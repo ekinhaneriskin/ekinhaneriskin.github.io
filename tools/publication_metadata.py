@@ -27,7 +27,7 @@ def crossref(d):
     return {'type':CROSSREF_TYPES.get(m.get('type'),''),'authors':authors,**{k:text(m.get(k)) for k in ('volume','issue','page','article-number','publisher')},'editors':[{'family':text(a.get('family')),'given':text(a.get('given')),'name':text(a.get('name'))} for a in (m.get('editor') or []) if isinstance(a,dict) and (a.get('family') or a.get('name'))]}
 
 def openalex(d,key):
-    base='https://api.openalex.org/works'; fields='doi,type,primary_location,open_access,biblio,topics,primary_topic,fwci,citation_normalized_percentile,cited_by_count,publication_year'
+    base='https://api.openalex.org/works'; fields='doi,type,primary_location,open_access,biblio,topics,primary_topic,fwci,citation_normalized_percentile,cited_by_count,publication_year,authorships'
     params={'api_key':key,'select':fields}
     try:
         obj=request_json('GET',base+'/https://doi.org/'+quote(d,safe='/'),params=params)
@@ -46,7 +46,7 @@ def openalex(d,key):
     if obj.get('type')=='article': typ='Conference paper' if src.get('type')=='conference' else 'Journal article' if src.get('type')=='journal' else ''
     first,last=text(bib.get('first_page')),text(bib.get('last_page'))
     pvalue=finite(pct.get('value'))
-    return {'type':typ,'topics':topics,'subfield':subfield,'is_oa':oa.get('is_oa') if isinstance(oa.get('is_oa'),bool) else None,'oa_status':text(oa.get('oa_status')),'fwci':finite(obj.get('fwci')),'percentile':pvalue if pvalue is not None and pvalue<=1 else None,'top1':pct.get('is_in_top_1_percent') is True,'top10':pct.get('is_in_top_10_percent') is True,'cited_by_count':finite(obj.get('cited_by_count')),'publication_year':obj.get('publication_year'),'volume':text(bib.get('volume')),'issue':text(bib.get('issue')),'page':first+('–'+last if first and last and last!=first else '')}
+    return {'authorships':obj.get('authorships') if isinstance(obj.get('authorships'),list) else [],'type':typ,'topics':topics,'subfield':subfield,'is_oa':oa.get('is_oa') if isinstance(oa.get('is_oa'),bool) else None,'oa_status':text(oa.get('oa_status')),'fwci':finite(obj.get('fwci')),'percentile':pvalue if pvalue is not None and pvalue<=1 else None,'top1':pct.get('is_in_top_1_percent') is True,'top10':pct.get('is_in_top_10_percent') is True,'cited_by_count':finite(obj.get('cited_by_count')),'publication_year':obj.get('publication_year'),'volume':text(bib.get('volume')),'issue':text(bib.get('issue')),'page':first+('–'+last if first and last and last!=first else '')}
 
 def fresh(entry,d,today,days):
     if not isinstance(entry,dict) or entry.get('doi')!=d or entry.get('version')!=VERSION: return False
@@ -63,7 +63,7 @@ def enrich(records,key=None,today=None):
         for source,fn,days in [('crossref',lambda:crossref(d),90),('openalex',lambda:openalex(d,key),7)]:
             if source=='openalex' and not key: continue
             old=meta.get(source)
-            if fresh(old,d,today,days): continue
+            if fresh(old,d,today,days) and (source!='openalex' or 'authorships' in old): continue
             try:
                 data=fn(); meta[source]={'doi':d,'version':VERSION,'checked_on':today.isoformat(),**data}; status='updated'
             except (SDGError,ValueError,TypeError,AttributeError,KeyError) as e:

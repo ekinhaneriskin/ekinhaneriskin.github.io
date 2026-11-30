@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 import requests
 import sdg_classifier
-from tools import publication_metadata
+from tools import publication_metadata, researcher_sources, collaborators
 from tools.publication_records import normalize_doi, deduplicate
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
@@ -152,8 +152,8 @@ def wos_backfill(records):
                 old=match(n,records)
                 if old: merge(records,[n])
 
-def orcid_records():
-    obj=get(f'https://pub.orcid.org/v3.0/{ORCID}/works',headers={'Accept':'application/json'}); out=[]
+def orcid_records(client=None):
+    obj=client.get(ORCID,"works") if client else get(f'https://pub.orcid.org/v3.0/{ORCID}/works',headers={'Accept':'application/json'}); out=[]
     for g in obj.get('group',[]):
         ws=g.get('work-summary',[])
         if not ws: continue
@@ -177,7 +177,7 @@ def orcid_records():
             continue
         d=next(iter(dois),''); uid=next(iter(uids),'')
         if title:
-            p={'title':title,'doi':d,'year':(dt.get('year') or {}).get('value',''),'journal':(w.get('journal-title') or {}).get('value','')}
+            p={'title':title,'doi':d,'year':(dt.get('year') or {}).get('value',''),'journal':(w.get('journal-title') or {}).get('value',''),'orcid_put_code':w.get('put-code'),'orcid_work_type':w.get('type'),'source':'ORCID'}
             if uid: p.update(wos_uid=uid,wos_link='https://www.webofscience.com/wos/woscc/full-record/'+uid,wos_source='ORCID (record identifier)',source='ORCID')
             out.append(p)
     return out
@@ -214,6 +214,35 @@ def merge_orcid(records,new):
         old=match(n,records)
         if old or record_wos_uid(n): merge(records,[n])
     return records
+def discover_verified(records,candidates,source,client=None):
+    known={researcher_sources.valid_doi(p.get('doi')) for p in records}; added=0; pending=0
+    for n in candidates:
+        d=researcher_sources.valid_doi(n.get('doi'))
+        if not d or d in known: continue
+        try:
+            verified=researcher_sources.verified_crossref(d)
+            if not verified: pending+=1; continue
+            merge(records,[{**verified,'source':source}]); known.add(d); added+=1
+        except (sdg_classifier.SDGError,ValueError,TypeError,KeyError,AttributeError): pending+=1
+    print(f'{source} independent discovery: {added} added; {pending} pending verification.')
+    return added,pending
+
+def enrich_orcid_details(records,candidates,client):
+    bydoi={clean_doi(p.get('doi')):p for p in records if p.get('doi')}
+    updated=failed=0
+    for n in candidates:
+        d=clean_doi(n.get('doi')); p=bydoi.get(d); code=n.get('orcid_put_code')
+        if not p or not str(code).isdigit(): continue
+        old=p.get('orcid_work_metadata') or {}
+        try: fresh=0<=(date.today()-date.fromisoformat(old['checked_on'])).days<90 and old.get('put_code')==code and old.get('doi')==d
+        except (ValueError,TypeError,KeyError): fresh=False
+        if fresh: continue
+        try:
+            contributors=researcher_sources.orcid_work_detail(client,code,d)
+            p['orcid_work_metadata']={'doi':d,'put_code':code,'checked_on':TODAY,'contributors':contributors}; updated+=1
+        except (sdg_classifier.SDGError,ValueError,TypeError,KeyError,AttributeError): failed+=1
+    print(f'ORCID work details: {updated} refreshed, {failed} unavailable; previous metadata retained.')
+
 def main():
     # Refuse to silently replace an invalid archive.
     data=json.loads(PATH.read_text(encoding='utf-8'))
@@ -231,10 +260,25 @@ def main():
     else:
         data.pop('metrics',None)
         print('INFO: Scopus author metrics disabled; optional API request skipped.')
+    client=researcher_sources.OrcidClient()
     try:
-        merge_orcid(records,orcid_records()); meta['orcid_as_of']=TODAY
-        print('ORCID: matched publications enriched; WoS-identified new records imported.')
-    except FetchError as e: errors.append('ORCID: '+str(e))
+        auth=client.authenticate(); print('ORCID: '+('authenticated public API' if auth else 'anonymous public API'))
+    except sdg_classifier.SDGError as e: errors.append('ORCID authentication: '+str(e)+'; anonymous fallback')
+    try:
+        candidates=orcid_records(client)
+        # Existing WoS fallback remains; unmatched DOI works require authorship verification.
+        merge_orcid(records,[n for n in candidates if match(n,records) or (not n.get('doi') and record_wos_uid(n))])
+        discover_verified(records,candidates,'ORCID',client)
+        merge_orcid(records,[n for n in candidates if match(n,records)])
+        enrich_orcid_details(records,candidates,client)
+        meta['orcid_as_of']=TODAY
+    except (FetchError,sdg_classifier.SDGError) as e: errors.append('ORCID: '+str(e))
+    if os.getenv('OPENALEX_API_KEY'):
+        try:
+            discover_verified(records,researcher_sources.openalex_candidates(os.getenv('OPENALEX_API_KEY')),'OpenAlex')
+            meta['openalex_discovery_as_of']=TODAY
+        except (sdg_classifier.SDGError,ValueError,TypeError,KeyError,AttributeError) as e:
+            errors.append('OpenAlex discovery: '+(str(e) if isinstance(e,sdg_classifier.SDGError) else type(e).__name__))
     if WOS_KEY:
         try:
             new=fetch_wos_publications()
@@ -258,6 +302,9 @@ def main():
         if p.get('first_author') and not p.get('author'): p['author']=p['first_author']+' et al. (author list incomplete)'
     sdg_classifier.enrich(records, ROOT/'sdg_report.json', force=os.getenv('FORCE_SDG_REFRESH','').lower()=='true')
     publication_metadata.enrich(records)
+    try: collaborators.refresh(records,ROOT,client)
+    except (OSError,ValueError,TypeError,KeyError,sdg_classifier.SDGError) as e:
+        errors.append('Collaborators: '+type(e).__name__+'; previous data retained')
     data['publications']=sorted(records,key=lambda p:(str(p.get('year') or ''),str(p.get('date') or '')),reverse=True)
     with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=ROOT,delete=False) as f:
         json.dump(data,f,ensure_ascii=False,indent=2); f.write('\n'); tmp=f.name

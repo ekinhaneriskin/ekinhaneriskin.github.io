@@ -96,3 +96,45 @@ Install this patch over v5.13 (retain all live JSON files, photos, secrets and t
 - Cite provides copyable plain-text APA-style, BibTeX and RIS when structured Crossref author metadata is available. These are locally generated exports, not authoritative publisher-formatted references; verify formatting and completeness before submission. If structured author metadata is absent, the existing bibliographic citation remains copyable and Crossref export links are supplied instead. Clipboard failure selects the text for manual copying.
 - DOI-only deduplication, Scopus/WoS/TR Dizin filters and citation counts, SDG logos and source policy, PlumX, video-only selected research, repository automation and page design remain unchanged. Metadata can be populated without forcing an SDG refresh. GitHub Actions summary reports metadata source updates/failures independently.
 - Validation: 56 automated tests passed. Chromium exercised topic/type filtering, reset, citation panel, clipboard success/manual selection fallback and no horizontal overflow at 1280, 768, 390 and 320 pixels using synthetic metadata in a temporary test archive. No synthetic metadata is included in the release. Live API responses, public deployment and actual widget loading still require verification. The local HTML preview uses an older archive snapshot (27 DOI records), so it does not reflect the live publication count or the yet-to-be-retrieved metadata.
+
+## v5.15 — ORCID Public API, independent discovery and collaborator profiles
+
+### Deployment (update, not a fresh archive)
+
+This consolidated code package contains all Python modules, the HTML template, tests, requirements and workflow. **Keep the live `publications.json`, `editorial.json`, `repositories.json`, existing `collaborators.json` / `collaborator_overrides.json` (if any), all photographs, favicon, CNAME and approved PDFs.** Do not replace them with a local preview database. The new index.html is built by GitHub Actions. Browser upload can reject hidden files: edit `.github/workflows/update_pubs.yml` directly using the supplied standalone workflow file. Keep Pages source = GitHub Actions. Existing .gitignore may be retained. Commit the files and launch a NEW manual run (not a rerun of an old commit).
+
+Existing secrets: `SCOPUS_API_KEY`, `OPENALEX_API_KEY`, optional `WOS_API_KEY` and `SCOPUS_INST_TOKEN`. New: `ORCID_CLIENT_ID`, `ORCID_CLIENT_SECRET`. No credential is written to JSON or HTML. OAuth client credentials use `/read-public`; missing credentials or authentication failure falls back to anonymous public reads, with a warning for failed authentication. Only public ORCID metadata is requested. Observe provider terms for display and reuse.
+
+### Discovery
+
+Scopus and optional WoS discovery remain. ORCID public works and OpenAlex works filtered by the owner's ORCID independently suggest new DOI records. New unindexed candidates require exact Crossref DOI, allowed bibliographic publication type, and a matching author ORCID or full normalized owner name. Unverified candidates are skipped; no Scopus/WoS index badge is inferred from ORCID/OpenAlex. Existing archive records remain untouched by this stricter candidate gate. DOI deduplication and DOI-only display remain. Crossref-unavailable works are not automatically imported. ORCID detailed works are checked for the same DOI and public contributor ORCIDs; refresh every 90 days.
+
+### Collaborators
+
+`collaborators.json` is generated from the DOI archive on manual/nightly publication refresh. Crossref byline order is retained. Exact same-paper ORCID/name matches link OpenAlex authorship identities; ORCID / OpenAlex IDs consolidate across papers. Conflicting ORCIDs are not merged. Unidentified authors stay unlinked and are listed in `unresolved` for review. No person search or inferred profile URLs based solely on name. The public Collaborators section provides linked researcher cards, joint DOI list and a publication filter. Affiliation labels are historical (from joint papers), not necessarily current employment. ORCID public researcher URLs and external identifiers provide additional personal/university, Scopus and WoS profile links when declared. OpenAlex identifiers are linked directly. Profiles are refreshed every 30 days; last valid profile data retained on request errors. The file is committed automatically but not copied to the Pages artifact; only rendered public details are deployed. The GitHub repository itself is public, so never enter private data.
+
+Optional `collaborator_overrides.json` is created manually (not overwritten by automation). Example only (replace placeholders with actual keys from collaborators.json and verified URLs):
+
+```json
+{
+  "researchers": {
+    "openalex:A123456789": {
+      "name": "Verified Researcher Name",
+      "profiles": {"University": "https://example.edu/profile", "Website": "https://example.edu/research"}
+    }
+  },
+  "matches": {
+    "10.1234/example": {"1": "openalex:A123456789"}
+  }
+}
+```
+
+`matches` uses the normalized DOI and zero-based author position in the provider byline. Use only after verifying the identity; avoid positional overrides on records with unstable bylines. A profile URL set to null removes that labeled automatic profile. Only HTTPS URLs are shown. Keep this file separate from generated data.
+
+### Header
+
+Fixed navigation overlays the photographs with no background at the top, becomes solid theme-colored after 12px scroll; mobile/tablet (<=900px) uses a collapsed hamburger navigation with a separate theme button. Escape, outside click, and navigation links close it. The full-screen photo includes the header height. PlumX medium (64px) is retained. Photos use cover and may crop on unusual aspect ratios; no stretching. Existing publication layout, video-only Selected research, SDGs, citation tools, index filters, and GitHub repository exclusions are unchanged.
+
+### Verification
+
+Run `python -m unittest discover -s tests -v` and `python tools/build.py --stage`. 66 local automated tests passed, including 10 new mocked discovery, OAuth and identity tests. Local Chromium layout checked at 1440x900, 1024x768, 920x768, 768x1024, 390x844, 360x640, and 844x390 using photographs from the earlier supplied Pages artifact. Live provider credentials, API payload availability, and GitHub deployment are not verified locally. Inspect the first new manual run summary and `collaborators.json` unresolved entries. The preview uses the earlier local archive, not the latest live bibliography.
