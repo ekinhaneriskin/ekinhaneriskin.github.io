@@ -5,18 +5,21 @@ from pathlib import Path
 from datetime import date
 from html import escape
 from urllib.parse import urlparse, quote
-import hashlib
 if __package__:
     from .publication_metadata import metadata, top_label, topic_groups
-    from .citation_display import author_html, citation, exports
+    from .citation_display import author_html, citation, exports, full_name
     from .github_repos import repositories_for_site
     from .publication_records import normalize_doi, valid_doi, deduplicate
+    from .collaborators import safe_url
+    from .researcher_sources import name_key
 else:
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
     from tools.publication_metadata import metadata, top_label, topic_groups
-    from tools.citation_display import author_html, citation, exports
+    from tools.citation_display import author_html, citation, exports, full_name
     from github_repos import repositories_for_site
     from publication_records import normalize_doi, valid_doi, deduplicate
+    from tools.collaborators import safe_url
+    from tools.researcher_sources import name_key
 ROOT=Path(__file__).resolve().parents[1]
 def h(s): return escape(str(s or ''),quote=True)
 def doi(s): return normalize_doi(s)
@@ -115,42 +118,43 @@ def author_metrics_html(m):
     stats=''.join(f'<div class="stat"><strong>{int(m[k]):,}</strong><span>{label}</span></div>' for k,label in fields)
     source=link('https://www.scopus.com/authid/detail.uri?authorId=57039193000','Scopus author profile')
     return f'<section class="metrics" aria-label="Scopus research metrics">{stats}<p class="metric-note">{source} · Updated {h(stamp.isoformat())}</p></section>'
-def collaborator_anchor(key):
-    return 'researcher-'+hashlib.sha256(key.encode()).hexdigest()[:20]
+def profile_links(r):
+    """Only links actually recorded for this matched researcher; no name-based URL guesses."""
+    profiles=r.get('profiles') or {}; out=[]; seen=set()
+    def add(label,url):
+        url=safe_url(url)
+        if url and url not in seen:
+            out.append({'label':str(label or 'Researcher link'), 'url':url}); seen.add(url)
+    for label in ('University','Website','ORCID','Scopus','WoS','OpenAlex'):
+        add(label,profiles.get(label))
+    for label,url in profiles.items(): add(label,url)
+    for item in r.get('urls') or []:
+        if isinstance(item,dict): add(item.get('label'),item.get('url'))
+    return out
 
 def linked_authors(p,pm,pool):
     line=(pool.get('by_doi') or {}).get(doi(p.get('doi'))) or []
     if not line: return author_html(p,pm,h)
-    # Do not replace a complete archive byline with an unverified partial list.
+    # A stale byline must not link a profile to a different author after metadata changes.
     cr=pm['crossref'].get('authors') or []
-    if cr and len(cr)!=len(line): return author_html(p,pm,h)
+    if cr and (len(cr)!=len(line) or any(name_key(full_name(a))!=name_key(b.get('name')) for a,b in zip(cr,line))):
+        return author_html(p,pm,h)
     if not cr and p.get('author') and 'incomplete' not in p['author'] and 'et al.' not in p['author']:
         return author_html(p,pm,h)
     parts=[]
     for a in line:
         n=h(a.get('name')); k=a.get('id')
-        if a.get('owner'): parts.append('<strong>'+n+'</strong>')
-        elif k in (pool.get('researchers') or {}): parts.append(f'<a class="coauthor-link" href="#{collaborator_anchor(k)}">{n}</a>')
-        else: parts.append(n)
+        if a.get('owner'):
+            parts.append('<strong>'+n+'</strong>'); continue
+        r=(pool.get('researchers') or {}).get(k) or {}
+        links=profile_links(r)
+        if not links:
+            parts.append(n); continue
+        first=links[0]; extra=''
+        if len(links)>1:
+            extra=f' data-profiles="{h(json.dumps(links,ensure_ascii=False))}" aria-haspopup="dialog"'
+        parts.append(f'<a class="coauthor-link" href="{h(first["url"])}" target="_blank" rel="noopener noreferrer"{extra}>{n}</a>')
     return ', '.join(parts)
-
-def collaborator_section(pool,pubs):
-    bydoi={p['doi']:p for p in pubs}; cards=[]
-    for key,r in sorted((pool.get('researchers') or {}).items(),key=lambda x:(-len(set(x[1].get('dois',[]))&bydoi.keys()),str(x[1].get('name','')).casefold())):
-        ds=sorted(set(r.get('dois',[]))&bydoi.keys())
-        if not ds: continue
-        n=len(ds); institutions=sorted({str(i.get('name')) for i in r.get('institutions',[]) if i.get('name')}); yr=sorted({str(bydoi[d].get('year')) for d in ds if str(bydoi[d].get('year')).isdigit()})
-        period=(yr[0]+'–'+yr[-1] if len(yr)>1 else yr[0] if yr else '')
-        affiliations='<p class="note">Affiliations in joint publications: '+h('; '.join(institutions))+'</p>' if institutions else ''
-        profiles=[link(web(url),label) for label,url in (r.get('profiles') or {}).items() if web(url)]
-        seen=set((r.get('profiles') or {}).values())
-        for u in r.get('urls',[]):
-            url=web(u.get('url'))
-            if url and url not in seen: profiles.append(link(url,u.get('label') or 'Researcher link')); seen.add(url)
-        papers=''.join('<li>'+title_link(bydoi[d])+'</li>' for d in ds)
-        cards.append(f'<details class="collaborator" id="{collaborator_anchor(key)}"><summary><strong>{h(r.get("name"))}</strong><span>{n} joint publication{"s" if n!=1 else ""}{h(" · "+period if period else "")}</span></summary>{affiliations}<div class="collaborator-links">{"".join(profiles)}</div><ul>{papers}</ul><a class="collab-filter" href="#publications" data-collaborator="{h(key)}">Filter publication list</a></details>')
-    if not cards: return '<p class="note">Researcher profiles will appear after verified author identities are synchronized.</p>'
-    return f'<p class="note">{len(cards)} identified collaborators in DOI-listed publications. Unresolved identities are not counted. Affiliations refer to joint publications, not necessarily current employment.</p><div class="collaborator-grid">{"".join(cards)}</div>'
 
 def build():
     raw=json.loads((ROOT/'publications.json').read_text()); ed=json.loads((ROOT/'editorial.json').read_text()); raw=raw if isinstance(raw,dict) else {'publications':raw,'metrics':{}}; pubs=list(raw['publications']); papers=ed['papers']; m=raw.get('metrics',{}); existing={doi(p.get('doi')) for p in pubs if p.get('doi')}; pubs.extend({'doi':d,**e['bibliography']} for d,e in papers.items() if e.get('bibliography') and doi(d) not in existing)
@@ -177,8 +181,6 @@ def build():
         if pm['type']: all_types.add(pm['type'])
         search=(' '.join(str(p.get(x) or '') for x in ('title','author','journal','doi'))+' '+ ' '.join(pm['topics']+groups)+' '+ ' '.join(str(a.get('given',''))+' '+str(a.get('family','')) for a in pm['crossref'].get('authors',[]))).lower()
         attr=f'data-order="{k}" data-year="{h(p.get("year"))}" data-title="{h(p["title"])}" data-search="{h(search)}" data-indices="{" ".join(indices)}" data-citations="{ci}" data-wos-citations="{int(p['wos_citations']) if str(p.get('wos_citations','')).isdigit() else -1}"'
-        collab_ids=[a['id'] for a in (pool.get('by_doi') or {}).get(d,[]) if a.get('id')]
-        attr+=f' data-collaborators="{h(json.dumps(collab_ids))}"'
         attr+=f' data-type="{h(pm["type"])}" data-topics="{h(json.dumps(groups,ensure_ascii=False))}"'
         badge=f'<span class="citations-count" title="Scopus citation count" aria-label="Scopus citations: {ci}">Cited: {ci}</span>' if ci>0 and 'scopus' in indices else ''
         ctext=''
@@ -201,7 +203,6 @@ def build():
     years=''.join(f'<option value="{h(y)}">{h(y)}</option>' for y in sorted({str(p['year']) for p in pubs if p.get('year')},reverse=True))
     meta=raw.get('metadata',{}); update=' '.join(f'{label}: {meta.get(key) or "not yet recorded"}. ' for key,label in [('scopus_publications_as_of','Scopus sync'),('wos_publications_as_of','WoS API sync'),('orcid_as_of','ORCID sync'),('openalex_discovery_as_of','OpenAlex discovery')])
     t=(ROOT/'tools/index.template.html').read_text(); vals={'METRICS':metrics,'FEATURED':''.join(features),'PUBLICATIONS':''.join(rows),'YEARS':years,'COUNT':str(len(pubs)),'REPOSITORIES':''.join(repos),'UPDATE':h(update),'CURRENT_YEAR':str(date.today().year),'FULLTEXT_OPTION':'<option value="fulltext">Author-shared PDF available</option>' if any(displayed_access(papers.get(doi(p.get('doi')),{})) for p in pubs) else '', 'FULLTEXT_NOTE':' Author-shared PDFs are provided only for individually approved versions.' if any(displayed_access(papers.get(doi(p.get('doi')),{})) for p in pubs) else ''}
-    vals['COLLABORATORS']=collaborator_section(pool,pubs)
     vals['TOPIC_OPTIONS']=''.join(f'<option value="{h(v)}">{h(v)}</option>' for v in sorted(all_groups))
     vals['TYPE_OPTIONS']=''.join(f'<option value="{h(v)}">{h(v)}</option>' for v in sorted(all_types))
     for k,v in vals.items(): t=t.replace('@@'+k+'@@',v)
