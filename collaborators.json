@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "researchers": {
     "orcid:0000-0002-4776-824X": {
       "name": "Serdal Terzi",
@@ -513,49 +513,38 @@
       "first_year": 2018,
       "last_year": 2026
     },
-    "orcid:0000-0001-6218-0826": {
-      "name": "Tahsin Baykal",
+    "orcid:0000-0002-3575-8079": {
+      "name": "Elif Cicek",
       "aliases": [
-        "Tahsin BAYKAL",
-        "Tahsin Baykal"
+        "Elif Cicek"
       ],
       "identifiers": [
-        "openalex:A5020253926",
-        "orcid:0000-0001-6218-0826"
+        "openalex:A5086039951",
+        "orcid:0000-0002-3575-8079"
       ],
       "institutions": [
         {
-          "name": "Süleyman Demirel Üniversitesi",
-          "country": "TR"
-        },
-        {
-          "name": "Kırıkkale University",
+          "name": "Hacettepe University",
           "country": "TR"
         }
       ],
       "dois": [
-        "10.1007/s40996-023-01320-6",
-        "10.1016/j.conbuildmat.2022.128004",
-        "10.1061/jhyeff.heeng-6144",
-        "10.24200/sci.2023.60144.6626",
-        "10.31590/ejosat.1082868",
-        "10.56578/jche020203",
         "10.56578/jche040203"
       ],
       "orcid_public": {
-        "name": "Tahsin Baykal",
+        "name": "Elif Cicek",
         "profiles": {},
         "urls": [],
-        "orcid": "0000-0001-6218-0826",
+        "orcid": "0000-0002-3575-8079",
         "checked_on": "2026-11-30"
       },
       "urls": [],
       "profiles": {
-        "ORCID": "https://orcid.org/0000-0001-6218-0826",
-        "OpenAlex": "https://openalex.org/A5020253926"
+        "ORCID": "https://orcid.org/0000-0002-3575-8079",
+        "OpenAlex": "https://openalex.org/A5086039951"
       },
-      "joint_publications": 7,
-      "first_year": 2022,
+      "joint_publications": 1,
+      "first_year": 2026,
       "last_year": 2026
     },
     "orcid:0000-0001-8034-5743": {
@@ -570,11 +559,11 @@
       ],
       "institutions": [
         {
-          "name": "Süleyman Demirel Üniversitesi",
+          "name": "Bandırma Onyedi Eylül University",
           "country": "TR"
         },
         {
-          "name": "Bandırma Onyedi Eylül University",
+          "name": "Süleyman Demirel Üniversitesi",
           "country": "TR"
         }
       ],
@@ -604,6 +593,51 @@
         "Scopus": "https://www.scopus.com/authid/detail.uri?authorId=57729368300"
       },
       "joint_publications": 8,
+      "first_year": 2022,
+      "last_year": 2026
+    },
+    "orcid:0000-0001-6218-0826": {
+      "name": "Tahsin Baykal",
+      "aliases": [
+        "Tahsin BAYKAL",
+        "Tahsin Baykal"
+      ],
+      "identifiers": [
+        "openalex:A5020253926",
+        "orcid:0000-0001-6218-0826"
+      ],
+      "institutions": [
+        {
+          "name": "Kırıkkale University",
+          "country": "TR"
+        },
+        {
+          "name": "Süleyman Demirel Üniversitesi",
+          "country": "TR"
+        }
+      ],
+      "dois": [
+        "10.1007/s40996-023-01320-6",
+        "10.1016/j.conbuildmat.2022.128004",
+        "10.1061/jhyeff.heeng-6144",
+        "10.24200/sci.2023.60144.6626",
+        "10.31590/ejosat.1082868",
+        "10.56578/jche020203",
+        "10.56578/jche040203"
+      ],
+      "orcid_public": {
+        "name": "Tahsin Baykal",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0001-6218-0826",
+        "checked_on": "2026-11-30"
+      },
+      "urls": [],
+      "profiles": {
+        "ORCID": "https://orcid.org/0000-0001-6218-0826",
+        "OpenAlex": "https://openalex.org/A5020253926"
+      },
+      "joint_publications": 7,
       "first_year": 2022,
       "last_year": 2026
     },
@@ -875,6 +909,54 @@
       },
       "joint_publications": 3,
       "first_year": 2020,
+      "last_year": 2024
+    },
+    "orcid:0000-0002-4998-3592": {
+      "name": "gulay malkoc",
+      "aliases": [
+        "Gulay Malkoc"
+      ],
+      "identifiers": [
+        "openalex:A5113446828",
+        "orcid:0000-0002-4998-3592"
+      ],
+      "institutions": [],
+      "dois": [
+        "10.56578/jche020405"
+      ],
+      "orcid_public": {
+        "name": "gulay malkoc",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0002-4998-3592",
+        "checked_on": "2026-11-30"
+      },
+      "urls": [],
+      "profiles": {
+        "ORCID": "https://orcid.org/0000-0002-4998-3592",
+        "OpenAlex": "https://openalex.org/A5113446828"
+      },
+      "joint_publications": 1,
+      "first_year": 2024,
+      "last_year": 2024
+    },
+    "openalex:A5115019737": {
+      "name": "Tansel Divrik",
+      "aliases": [
+        "Tansel Divrik"
+      ],
+      "identifiers": [
+        "openalex:A5115019737"
+      ],
+      "institutions": [],
+      "dois": [
+        "10.56578/jche020405"
+      ],
+      "profiles": {
+        "OpenAlex": "https://openalex.org/A5115019737"
+      },
+      "joint_publications": 1,
+      "first_year": 2024,
       "last_year": 2024
     },
     "orcid:0000-0001-5714-5102": {
@@ -1220,6 +1302,40 @@
       "first_year": 2020,
       "last_year": 2020
     },
+    "orcid:0000-0003-4504-4384": {
+      "name": "huseyin akbulut",
+      "aliases": [
+        "Hüseyin AKBULUT"
+      ],
+      "identifiers": [
+        "openalex:A5005209845",
+        "orcid:0000-0003-4504-4384"
+      ],
+      "institutions": [
+        {
+          "name": "Afyon Kocatepe University",
+          "country": "TR"
+        }
+      ],
+      "dois": [
+        "10.29130/dubited.686047"
+      ],
+      "orcid_public": {
+        "name": "huseyin akbulut",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0003-4504-4384",
+        "checked_on": "2026-11-30"
+      },
+      "urls": [],
+      "profiles": {
+        "ORCID": "https://orcid.org/0000-0003-4504-4384",
+        "OpenAlex": "https://openalex.org/A5005209845"
+      },
+      "joint_publications": 1,
+      "first_year": 2020,
+      "last_year": 2020
+    },
     "orcid:0000-0003-1917-1654": {
       "name": "Buket Capali",
       "aliases": [
@@ -1286,6 +1402,80 @@
       },
       "joint_publications": 1,
       "first_year": 2019,
+      "last_year": 2019
+    },
+    "orcid:0000-0001-6754-7105": {
+      "name": "Onur Sarioglu",
+      "aliases": [
+        "Onur SARIOĞLU",
+        "Onur Sarioglu"
+      ],
+      "identifiers": [
+        "openalex:A5060181961",
+        "orcid:0000-0001-6754-7105"
+      ],
+      "institutions": [
+        {
+          "name": "Süleyman Demirel Üniversitesi",
+          "country": "TR"
+        }
+      ],
+      "dois": [
+        "10.1016/j.conbuildmat.2016.08.147",
+        "10.21923/jesd.553502"
+      ],
+      "orcid_public": {
+        "name": "Onur Sarioglu",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0001-6754-7105",
+        "checked_on": "2026-11-30"
+      },
+      "urls": [],
+      "profiles": {
+        "ORCID": "https://orcid.org/0000-0001-6754-7105",
+        "OpenAlex": "https://openalex.org/A5060181961"
+      },
+      "joint_publications": 2,
+      "first_year": 2016,
+      "last_year": 2019
+    },
+    "orcid:0000-0003-0209-8323": {
+      "name": "DİCLE ÖZDEMİR KÜÇÜKÇAPRAZ",
+      "aliases": [
+        "D. Ozdemir Kucukcapraz",
+        "Dicle Ozdemir Kucukcapraz",
+        "Dicle ÖZDEMİR KÜÇÜKÇAPRAZ"
+      ],
+      "identifiers": [
+        "openalex:A5008070239",
+        "orcid:0000-0003-0209-8323"
+      ],
+      "institutions": [
+        {
+          "name": "Süleyman Demirel Üniversitesi",
+          "country": "TR"
+        }
+      ],
+      "dois": [
+        "10.1016/j.conbuildmat.2015.12.193",
+        "10.1109/inista.2016.7571848",
+        "10.21923/jesd.553502"
+      ],
+      "orcid_public": {
+        "name": "DİCLE ÖZDEMİR KÜÇÜKÇAPRAZ",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0003-0209-8323",
+        "checked_on": "2026-11-30"
+      },
+      "urls": [],
+      "profiles": {
+        "ORCID": "https://orcid.org/0000-0003-0209-8323",
+        "OpenAlex": "https://openalex.org/A5008070239"
+      },
+      "joint_publications": 3,
+      "first_year": 2016,
       "last_year": 2019
     },
     "orcid:0000-0001-5829-2796": {
@@ -1442,162 +1632,6 @@
       "first_year": 2017,
       "last_year": 2017
     },
-    "orcid:0000-0001-6754-7105": {
-      "name": "Onur Sarioglu",
-      "aliases": [
-        "Onur SARIOĞLU",
-        "Onur Sarioglu"
-      ],
-      "identifiers": [
-        "openalex:A5060181961",
-        "orcid:0000-0001-6754-7105"
-      ],
-      "institutions": [
-        {
-          "name": "Süleyman Demirel Üniversitesi",
-          "country": "TR"
-        }
-      ],
-      "dois": [
-        "10.1016/j.conbuildmat.2016.08.147",
-        "10.21923/jesd.553502"
-      ],
-      "orcid_public": {
-        "name": "Onur Sarioglu",
-        "profiles": {},
-        "urls": [],
-        "orcid": "0000-0001-6754-7105",
-        "checked_on": "2026-11-30"
-      },
-      "urls": [],
-      "profiles": {
-        "ORCID": "https://orcid.org/0000-0001-6754-7105",
-        "OpenAlex": "https://openalex.org/A5060181961"
-      },
-      "joint_publications": 2,
-      "first_year": 2016,
-      "last_year": 2019
-    },
-    "orcid:0000-0003-0209-8323": {
-      "name": "DİCLE ÖZDEMİR KÜÇÜKÇAPRAZ",
-      "aliases": [
-        "D. Ozdemir Kucukcapraz",
-        "Dicle Ozdemir Kucukcapraz",
-        "Dicle ÖZDEMİR KÜÇÜKÇAPRAZ"
-      ],
-      "identifiers": [
-        "openalex:A5008070239",
-        "orcid:0000-0003-0209-8323"
-      ],
-      "institutions": [
-        {
-          "name": "Süleyman Demirel Üniversitesi",
-          "country": "TR"
-        }
-      ],
-      "dois": [
-        "10.1016/j.conbuildmat.2015.12.193",
-        "10.1109/inista.2016.7571848",
-        "10.21923/jesd.553502"
-      ],
-      "orcid_public": {
-        "name": "DİCLE ÖZDEMİR KÜÇÜKÇAPRAZ",
-        "profiles": {},
-        "urls": [],
-        "orcid": "0000-0003-0209-8323",
-        "checked_on": "2026-11-30"
-      },
-      "urls": [],
-      "profiles": {
-        "ORCID": "https://orcid.org/0000-0003-0209-8323",
-        "OpenAlex": "https://openalex.org/A5008070239"
-      },
-      "joint_publications": 3,
-      "first_year": 2016,
-      "last_year": 2019
-    },
-    "orcid:0000-0002-3575-8079": {
-      "name": "Elif Cicek",
-      "aliases": [
-        "Elif Cicek"
-      ],
-      "identifiers": [
-        "openalex:A5086039951",
-        "orcid:0000-0002-3575-8079"
-      ],
-      "institutions": [
-        {
-          "name": "Hacettepe University",
-          "country": "TR"
-        }
-      ],
-      "dois": [
-        "10.56578/jche040203"
-      ],
-      "orcid_public": {
-        "name": "Elif Cicek",
-        "profiles": {},
-        "urls": [],
-        "orcid": "0000-0002-3575-8079",
-        "checked_on": "2026-11-30"
-      },
-      "urls": [],
-      "profiles": {
-        "ORCID": "https://orcid.org/0000-0002-3575-8079",
-        "OpenAlex": "https://openalex.org/A5086039951"
-      },
-      "joint_publications": 1,
-      "first_year": 2026,
-      "last_year": 2026
-    },
-    "orcid:0000-0002-4998-3592": {
-      "name": "gulay malkoc",
-      "aliases": [
-        "Gulay Malkoc"
-      ],
-      "identifiers": [
-        "openalex:A5113446828",
-        "orcid:0000-0002-4998-3592"
-      ],
-      "institutions": [],
-      "dois": [
-        "10.56578/jche020405"
-      ],
-      "orcid_public": {
-        "name": "gulay malkoc",
-        "profiles": {},
-        "urls": [],
-        "orcid": "0000-0002-4998-3592",
-        "checked_on": "2026-11-30"
-      },
-      "urls": [],
-      "profiles": {
-        "ORCID": "https://orcid.org/0000-0002-4998-3592",
-        "OpenAlex": "https://openalex.org/A5113446828"
-      },
-      "joint_publications": 1,
-      "first_year": 2024,
-      "last_year": 2024
-    },
-    "openalex:A5115019737": {
-      "name": "Tansel Divrik",
-      "aliases": [
-        "Tansel Divrik"
-      ],
-      "identifiers": [
-        "openalex:A5115019737"
-      ],
-      "institutions": [],
-      "dois": [
-        "10.56578/jche020405"
-      ],
-      "profiles": {
-        "OpenAlex": "https://openalex.org/A5115019737"
-      },
-      "joint_publications": 1,
-      "first_year": 2024,
-      "last_year": 2024
-    },
     "orcid:0000-0002-6590-8672": {
       "name": "Meltem Saplioglu",
       "aliases": [
@@ -1674,40 +1708,6 @@
       "joint_publications": 1,
       "first_year": 2013,
       "last_year": 2013
-    },
-    "orcid:0000-0003-4504-4384": {
-      "name": "huseyin akbulut",
-      "aliases": [
-        "Hüseyin AKBULUT"
-      ],
-      "identifiers": [
-        "openalex:A5005209845",
-        "orcid:0000-0003-4504-4384"
-      ],
-      "institutions": [
-        {
-          "name": "Afyon Kocatepe University",
-          "country": "TR"
-        }
-      ],
-      "dois": [
-        "10.29130/dubited.686047"
-      ],
-      "orcid_public": {
-        "name": "huseyin akbulut",
-        "profiles": {},
-        "urls": [],
-        "orcid": "0000-0003-4504-4384",
-        "checked_on": "2026-11-30"
-      },
-      "urls": [],
-      "profiles": {
-        "ORCID": "https://orcid.org/0000-0003-4504-4384",
-        "OpenAlex": "https://openalex.org/A5005209845"
-      },
-      "joint_publications": 1,
-      "first_year": 2020,
-      "last_year": 2020
     }
   },
   "by_doi": {
@@ -1790,6 +1790,38 @@
         "name": "Sebnem Karahancer",
         "id": "orcid:0000-0001-7734-2365"
       },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      }
+    ],
+    "10.56578/jche040203": [
+      {
+        "name": "Elif Cicek",
+        "id": "orcid:0000-0002-3575-8079"
+      },
+      {
+        "name": "Fatih Ergezer",
+        "id": "orcid:0000-0001-8034-5743"
+      },
+      {
+        "name": "Tahsin Baykal",
+        "id": "orcid:0000-0001-6218-0826"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      }
+    ],
+    "10.56578/jhmies010101": [
       {
         "name": "Serdal Terzi",
         "id": "orcid:0000-0002-4776-824X"
@@ -1921,6 +1953,64 @@
         "id": "orcid:0000-0001-5181-4109"
       }
     ],
+    "10.56578/jche020203": [
+      {
+        "name": "Tahsin Baykal",
+        "id": "orcid:0000-0001-6218-0826"
+      },
+      {
+        "name": "Fatih Ergezer",
+        "id": "orcid:0000-0001-8034-5743"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      }
+    ],
+    "10.56578/jche020405": [
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      },
+      {
+        "name": "Mehmet Saltan",
+        "id": "orcid:0000-0001-6221-4918"
+      },
+      {
+        "name": "Sebnem Karahancer",
+        "id": "orcid:0000-0001-7734-2365"
+      },
+      {
+        "name": "Gulay Malkoc",
+        "id": "orcid:0000-0002-4998-3592"
+      },
+      {
+        "name": "Tansel Divrik",
+        "id": "openalex:A5115019737"
+      },
+      {
+        "name": "Fatih Ergezer",
+        "id": "orcid:0000-0001-8034-5743"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      },
+      {
+        "name": "Kemal Muhammet Erten",
+        "id": "orcid:0000-0001-5181-4109"
+      }
+    ],
+    "10.53635/jit.1563541": [
+      {
+        "name": "Ekinhan Erişkin",
+        "owner": true
+      }
+    ],
     "10.1007/s00500-022-07735-z": [
       {
         "name": "Ekinhan Eriskin",
@@ -1979,6 +2069,30 @@
       {
         "name": "Halim Ceylan",
         "id": "orcid:0000-0002-4616-5439"
+      }
+    ],
+    "10.31590/ejosat.1082868": [
+      {
+        "name": "Tahsin BAYKAL",
+        "id": "orcid:0000-0001-6218-0826"
+      },
+      {
+        "name": "Fatih ERGEZER",
+        "id": "orcid:0000-0001-8034-5743"
+      },
+      {
+        "name": "Ekinhan ERİŞKİN",
+        "owner": true
+      },
+      {
+        "name": "Serdal TERZİ",
+        "id": "orcid:0000-0002-4776-824X"
+      }
+    ],
+    "10.35193/bseufbd.885635": [
+      {
+        "name": "Ekinhan ERİŞKİN",
+        "owner": true
       }
     ],
     "10.1016/j.conbuildmat.2020.118721": [
@@ -2134,6 +2248,24 @@
         "id": "orcid:0000-0001-6221-4918"
       }
     ],
+    "10.29130/dubited.686047": [
+      {
+        "name": "Kemal Muhammet ERTEN",
+        "id": "orcid:0000-0001-5181-4109"
+      },
+      {
+        "name": "Serdal TERZİ",
+        "id": "orcid:0000-0002-4776-824X"
+      },
+      {
+        "name": "Hüseyin AKBULUT",
+        "id": "orcid:0000-0003-4504-4384"
+      },
+      {
+        "name": "Ekinhan ERİŞKİN",
+        "owner": true
+      }
+    ],
     "10.1080/14680629.2017.1374999": [
       {
         "name": "Ekinhan Eriskin",
@@ -2190,6 +2322,32 @@
         "id": "openalex:A5042105577"
       }
     ],
+    "10.21923/jesd.553502": [
+      {
+        "name": "Şebnem KARAHANÇER",
+        "id": "orcid:0000-0001-7734-2365"
+      },
+      {
+        "name": "Ekinhan ERİŞKİN",
+        "owner": true
+      },
+      {
+        "name": "Mehmet SALTAN",
+        "id": "orcid:0000-0001-6221-4918"
+      },
+      {
+        "name": "Serdal TERZİ",
+        "id": "orcid:0000-0002-4776-824X"
+      },
+      {
+        "name": "Onur SARIOĞLU",
+        "id": "orcid:0000-0001-6754-7105"
+      },
+      {
+        "name": "Dicle ÖZDEMİR KÜÇÜKÇAPRAZ",
+        "id": "orcid:0000-0003-0209-8323"
+      }
+    ],
     "10.5592/co/cetra.2018.788": [
       {
         "name": "Ekinhan Eriskin",
@@ -2232,6 +2390,28 @@
       {
         "name": "Nihat Morova",
         "id": "orcid:0000-0002-7571-6658"
+      },
+      {
+        "name": "Mehmet Saltan",
+        "id": "orcid:0000-0001-6221-4918"
+      },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      }
+    ],
+    "10.21923/jesd.306098": [
+      {
+        "name": "Şebnem Karahançer",
+        "id": "orcid:0000-0001-7734-2365"
+      },
+      {
+        "name": "Ekinhan Erişkin",
+        "owner": true
+      },
+      {
+        "name": "Buket Çapalı",
+        "id": "orcid:0000-0003-1917-1654"
       },
       {
         "name": "Mehmet Saltan",
@@ -2347,6 +2527,54 @@
         "id": "orcid:0000-0001-6221-4918"
       }
     ],
+    "10.21533/pen.v5.i2.1985": [
+      {
+        "name": "Sercan Serin",
+        "id": "orcid:0000-0001-6025-6233"
+      },
+      {
+        "name": "Sebnem Karahancer",
+        "id": "orcid:0000-0001-7734-2365"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      },
+      {
+        "name": "Nihat Morova",
+        "id": "orcid:0000-0002-7571-6658"
+      },
+      {
+        "name": "Mehmet Saltan",
+        "id": "orcid:0000-0001-6221-4918"
+      },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      }
+    ],
+    "10.18844/gjit.v7i3.2836": [
+      {
+        "name": "Sebnem Sargin Karahancer",
+        "id": "orcid:0000-0001-7734-2365"
+      },
+      {
+        "name": "Ekinhan Eriskin",
+        "owner": true
+      },
+      {
+        "name": "Buket Capali",
+        "id": "orcid:0000-0003-1917-1654"
+      },
+      {
+        "name": "Serdal Terzi",
+        "id": "orcid:0000-0002-4776-824X"
+      },
+      {
+        "name": "Mehmet Saltan",
+        "id": "orcid:0000-0001-6221-4918"
+      }
+    ],
     "10.1016/j.conbuildmat.2016.08.147": [
       {
         "name": "Sebnem Sargin Karahancer",
@@ -2437,64 +2665,6 @@
         "owner": true
       }
     ],
-    "10.56578/jche040203": [
-      {
-        "name": "Elif Cicek",
-        "id": "orcid:0000-0002-3575-8079"
-      },
-      {
-        "name": "Fatih Ergezer",
-        "id": "orcid:0000-0001-8034-5743"
-      },
-      {
-        "name": "Tahsin Baykal",
-        "id": "orcid:0000-0001-6218-0826"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      },
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      }
-    ],
-    "10.31590/ejosat.1082868": [
-      {
-        "name": "Tahsin BAYKAL",
-        "id": "orcid:0000-0001-6218-0826"
-      },
-      {
-        "name": "Fatih ERGEZER",
-        "id": "orcid:0000-0001-8034-5743"
-      },
-      {
-        "name": "Ekinhan ERİŞKİN",
-        "owner": true
-      },
-      {
-        "name": "Serdal TERZİ",
-        "id": "orcid:0000-0002-4776-824X"
-      }
-    ],
-    "10.56578/jche020203": [
-      {
-        "name": "Tahsin Baykal",
-        "id": "orcid:0000-0001-6218-0826"
-      },
-      {
-        "name": "Fatih Ergezer",
-        "id": "orcid:0000-0001-8034-5743"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      },
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      }
-    ],
     "10.19113/sdufbed.85880": [
       {
         "name": "Sebnem KARAHANCER",
@@ -2517,114 +2687,6 @@
         "id": "orcid:0000-0002-4776-824X"
       }
     ],
-    "10.21533/pen.v5.i2.1985": [
-      {
-        "name": "Sercan Serin",
-        "id": "orcid:0000-0001-6025-6233"
-      },
-      {
-        "name": "Sebnem Karahancer",
-        "id": "orcid:0000-0001-7734-2365"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      },
-      {
-        "name": "Nihat Morova",
-        "id": "orcid:0000-0002-7571-6658"
-      },
-      {
-        "name": "Mehmet Saltan",
-        "id": "orcid:0000-0001-6221-4918"
-      },
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      }
-    ],
-    "10.56578/jche020405": [
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      },
-      {
-        "name": "Mehmet Saltan",
-        "id": "orcid:0000-0001-6221-4918"
-      },
-      {
-        "name": "Sebnem Karahancer",
-        "id": "orcid:0000-0001-7734-2365"
-      },
-      {
-        "name": "Gulay Malkoc",
-        "id": "orcid:0000-0002-4998-3592"
-      },
-      {
-        "name": "Tansel Divrik",
-        "id": "openalex:A5115019737"
-      },
-      {
-        "name": "Fatih Ergezer",
-        "id": "orcid:0000-0001-8034-5743"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      },
-      {
-        "name": "Kemal Muhammet Erten",
-        "id": "orcid:0000-0001-5181-4109"
-      }
-    ],
-    "10.21923/jesd.306098": [
-      {
-        "name": "Şebnem Karahançer",
-        "id": "orcid:0000-0001-7734-2365"
-      },
-      {
-        "name": "Ekinhan Erişkin",
-        "owner": true
-      },
-      {
-        "name": "Buket Çapalı",
-        "id": "orcid:0000-0003-1917-1654"
-      },
-      {
-        "name": "Mehmet Saltan",
-        "id": "orcid:0000-0001-6221-4918"
-      },
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      }
-    ],
-    "10.21923/jesd.553502": [
-      {
-        "name": "Şebnem KARAHANÇER",
-        "id": "orcid:0000-0001-7734-2365"
-      },
-      {
-        "name": "Ekinhan ERİŞKİN",
-        "owner": true
-      },
-      {
-        "name": "Mehmet SALTAN",
-        "id": "orcid:0000-0001-6221-4918"
-      },
-      {
-        "name": "Serdal TERZİ",
-        "id": "orcid:0000-0002-4776-824X"
-      },
-      {
-        "name": "Onur SARIOĞLU",
-        "id": "orcid:0000-0001-6754-7105"
-      },
-      {
-        "name": "Dicle ÖZDEMİR KÜÇÜKÇAPRAZ",
-        "id": "orcid:0000-0003-0209-8323"
-      }
-    ],
     "10.17265/2328-2142/2013.12.003": [
       {
         "name": "Meltem Saplioglu",
@@ -2640,68 +2702,6 @@
       },
       {
         "name": "Ekinhan Eriskin",
-        "owner": true
-      }
-    ],
-    "10.56578/jhmies010101": [
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      }
-    ],
-    "10.18844/gjit.v7i3.2836": [
-      {
-        "name": "Sebnem Sargin Karahancer",
-        "id": "orcid:0000-0001-7734-2365"
-      },
-      {
-        "name": "Ekinhan Eriskin",
-        "owner": true
-      },
-      {
-        "name": "Buket Capali",
-        "id": "orcid:0000-0003-1917-1654"
-      },
-      {
-        "name": "Serdal Terzi",
-        "id": "orcid:0000-0002-4776-824X"
-      },
-      {
-        "name": "Mehmet Saltan",
-        "id": "orcid:0000-0001-6221-4918"
-      }
-    ],
-    "10.29130/dubited.686047": [
-      {
-        "name": "Kemal Muhammet ERTEN",
-        "id": "orcid:0000-0001-5181-4109"
-      },
-      {
-        "name": "Serdal TERZİ",
-        "id": "orcid:0000-0002-4776-824X"
-      },
-      {
-        "name": "Hüseyin AKBULUT",
-        "id": "orcid:0000-0003-4504-4384"
-      },
-      {
-        "name": "Ekinhan ERİŞKİN",
-        "owner": true
-      }
-    ],
-    "10.35193/bseufbd.885635": [
-      {
-        "name": "Ekinhan ERİŞKİN",
-        "owner": true
-      }
-    ],
-    "10.53635/jit.1563541": [
-      {
-        "name": "Ekinhan Erişkin",
         "owner": true
       }
     ]
@@ -2750,7 +2750,7 @@
     }
   ],
   "diagnostics": {
-    "profiles_refreshed": 37,
+    "profiles_refreshed": 0,
     "profile_errors": 0
   }
 }
