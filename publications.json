@@ -280,7 +280,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105057908777",
       "first_author": "Eriskin E.",
       "citations": 0,
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "orcid_work_metadata": {
         "doi": "10.1016/j.ress.2026.113930",
         "put_code": 234118449,
@@ -309,9 +309,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001749739900001",
       "date": "2026-04-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001749739900001",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -510,7 +510,8 @@
         "put_code": 216613942,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Segment-level roughness forecasting and rule-based maintenance prioritization for pavement management systems using a simplified NBeatsX-inspired neural network",
@@ -524,9 +525,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001773633100001",
       "date": "2026-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001773633100001",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1080/10298436.2026.2677651|Segment-level roughness forecasting and rule-based maintenance prioritization for pavement management systems using a simplified NBeatsX-inspired neural network",
@@ -751,7 +752,8 @@
         "put_code": 217156450,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "A Horizon-Adaptive Benchmarking Framework for Long-Term Reservoir Storage Forecasting Using Physics-Informed Transformers and Machine Learning",
@@ -769,9 +771,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001651149800011",
       "date": "2026-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001651149800011",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -1044,7 +1046,8 @@
         "put_code": 216613943,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Perpetual Pavement Design for Turkish Highways: A Sustainable Approach to Long-Life Asphalt Infrastructure",
@@ -1057,7 +1060,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105044115246",
       "date": "2026-01-01",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1061/9780784487037.003|Perpetual Pavement Design for Turkish Highways: A Sustainable Approach to Long-Life Asphalt Infrastructure",
@@ -1904,7 +1907,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105051213848",
       "date": "2026-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.trpro.2026.07.182|Predictive modeling of pavement final service life using machine learning techniques",
@@ -2920,9 +2923,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001586172500036",
       "date": "2025-01-01",
       "first_author": "Terzi ",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001586172500036",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1061/9780784486214.036|Estimating Pavement Temperature Using Machine Learning Models Based on Climatic Data",
@@ -3466,7 +3469,8 @@
         "put_code": 216815918,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Accident severity prediction in big data using auto-machine learning",
@@ -3485,9 +3489,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001591176700002",
       "date": "2025-01-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001591176700002",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -3845,7 +3849,8 @@
         "put_code": 216613944,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Collaborative Game-Theoretic Optimization of Public Transport Fare Policies: A Global Framework for Sustainable Urban Mobility",
@@ -3865,9 +3870,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001386540200001",
       "date": "2024-12-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001386540200001",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -4058,7 +4063,8 @@
         "put_code": 175071579,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Using Ensemble Machine Learning to Estimate International Roughness Index of Asphalt Pavements",
@@ -4072,9 +4078,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001132106300001",
       "date": "2024-08-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001132106300001",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/s40996-023-01320-6|Using Ensemble Machine Learning to Estimate International Roughness Index of Asphalt Pavements",
@@ -4391,7 +4397,8 @@
         "put_code": 216613950,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Predicting Hydrological Droughts of Long-Narrow Type Drainage Basin Using Monte Carlo Technique",
@@ -4410,9 +4417,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001202621600013",
       "date": "2024-06-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001202621600013",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -4741,7 +4748,8 @@
         "put_code": 208704923,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "An alternative approach for increasing the visibility of roads",
@@ -4760,9 +4768,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001416924800003",
       "date": "2024-01-01",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:001416924800003",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -5385,7 +5393,8 @@
         "put_code": 216613949,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.56578/jche020203",
@@ -6529,9 +6538,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000900793700004",
       "date": "2023-06-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000900793700004",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -6964,7 +6973,8 @@
         "put_code": 216613951,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Importance of A-pillars of vehicles during intersection approach",
@@ -7144,9 +7154,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000813423000003",
       "date": "2022-08-01",
       "first_author": "Taciroğlu M.V.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000813423000003",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.conbuildmat.2022.128004|Investigation of waste quartz sand as filler in hot-mix asphalt",
@@ -7518,7 +7528,8 @@
         "put_code": 216613952,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Development of dynamic traffic signal control based on Monte Carlo simulation approach",
@@ -7535,9 +7546,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000742841900008",
       "date": "2022-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000742841900008",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -7808,7 +7819,8 @@
         "put_code": 106812865,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.31590/ejosat.1082868",
@@ -8323,9 +8335,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000535925900030",
       "date": "2020-07-20",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000535925900030",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_manual": true,
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -8804,7 +8816,8 @@
         "put_code": 216613954,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Evaluating mechanical properties of bitumen and hot mix asphalt modified with nano ferric oxide",
@@ -8818,9 +8831,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000514748700061",
       "date": "2020-02-20",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000514748700061",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.conbuildmat.2019.117381|Evaluating mechanical properties of bitumen and hot mix asphalt modified with nano ferric oxide",
@@ -9298,7 +9311,8 @@
         "put_code": 216613955,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Investigation the Usability of Garnet as Filler Material in Hot Mix Asphalt",
@@ -9311,7 +9325,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085204877",
       "date": "2020-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_60|Investigation the Usability of Garnet as Filler Material in Hot Mix Asphalt",
@@ -9832,7 +9846,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085193242",
       "date": "2020-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_54|Expanded Glass Usability in Hot-Mix Asphalt as Fine Aggregate",
@@ -10359,7 +10373,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085218062",
       "date": "2020-01-01",
       "first_author": "Karahancer B.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_61|Utility of Aramid, Polyolefin and Polypropylene Combination in Hot Mix Asphalt as a Fiber Material",
@@ -11092,9 +11106,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000454358700012",
       "date": "2019-01-02",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000454358700012",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1080/14680629.2017.1374999|Increasing the visibility of roads using phosphorous paint",
@@ -11562,7 +11576,8 @@
         "put_code": 216613957,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Moisture Susceptibility of Nano-Al2O3 and SiO2 Modified Asphalt Mixtures",
@@ -11575,7 +11590,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85073903849",
       "date": "2019-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1061/9780784482469.013|Moisture Susceptibility of Nano-Al2O3 and SiO2 Modified Asphalt Mixtures",
@@ -11973,7 +11988,7 @@
       "journal": "AIRFIELD AND HIGHWAY PAVEMENTS 2019: TESTING AND CHARACTERIZATION OF PAVEMENT MATERIALS",
       "wos_uid": "WOS:000494465200013",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000494465200013",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "source": "ORCID",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -12032,7 +12047,9 @@
         "review_candidates": [],
         "applied": [],
         "errors": []
-      }
+      },
+      "author": "Karahancer, S., Eriskin, E., Saltan, M., Terzi, S., Akbas, M. Y., Cengizhan, A.",
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.21923/jesd.553502",
@@ -12462,7 +12479,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85061295763",
       "date": "2018-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "|Sulphur factory waste usability in hot mix asphalt as filler material",
@@ -12529,7 +12546,7 @@
       "journal": "ROAD AND RAIL INFRASTRUCTURE V",
       "wos_uid": "WOS:000518218300049",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000518218300049",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "source": "ORCID",
       "author": "Ekinhan Eriskin, Sebnem Karahancer, Kemal Armagan, Caglar Sivri, Serdal Terzi, Mehmet Saltan",
       "sdg_classification": {
@@ -12924,7 +12941,8 @@
         "put_code": 216613959,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "USABILITY OF HEMP FIBER IN DENSE GRADED HOT MIX ASPHALT MIXTURE",
@@ -12933,7 +12951,7 @@
       "journal": "ROAD AND RAIL INFRASTRUCTURE V",
       "wos_uid": "WOS:000518218300052",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000518218300052",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "source": "ORCID",
       "author": "Sebnem Karahancer, Ekinhan Eriskin, Kemal Armagan, Nihat Morova, Mehmet Saltan, Serdal Terzi",
       "sdg_classification": {
@@ -13285,7 +13303,8 @@
         "put_code": 216613958,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.21923/jesd.306098",
@@ -13673,9 +13692,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000416528900013",
       "date": "2017-09-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000416528900013",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.acme.2017.03.006|Waste frying oil modified bitumen usage for sustainable hot mix asphalt pavement",
@@ -13998,7 +14017,8 @@
         "put_code": 216613960,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Modelling Marshall Stability of fiber reinforced asphalt mixtures with ANFIS",
@@ -14011,10 +14031,10 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85030233095",
       "date": "2017-08-03",
       "first_author": "Morova N.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000450992400031",
       "wos_uid": "WOS:000450992400031",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1109/inista.2017.8001152|Modelling Marshall Stability of fiber reinforced asphalt mixtures with ANFIS",
@@ -14457,7 +14477,8 @@
           "issue": "",
           "page": "174–179"
         }
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Examination of the Effect of Superhydrophobic Coated Pavement under Wet Conditions",
@@ -14471,9 +14492,9 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000404961500070",
       "date": "2017-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "wos_uid": "WOS:000404961500070",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.proeng.2017.04.411|Examination of the Effect of Superhydrophobic Coated Pavement under Wet Conditions",
@@ -14776,7 +14797,8 @@
         "put_code": 216613962,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Estimation of specific gravity with penetration and penetration index parameters by artificial neural network",
@@ -14789,7 +14811,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85035317532",
       "date": "2017-01-01",
       "first_author": "Serin S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.21533/pen.v5i2.106|Estimation of specific gravity with penetration and penetration index parameters by artificial neural network",
@@ -14797,57 +14819,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-02",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "not_found",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0205004513,
-            "2": 0.0726760626,
-            "3": 0.0071066618,
-            "4": 0.0134601,
-            "5": 0.0314391255,
-            "6": 0.00778630376,
-            "7": 0.135329366,
-            "8": 0.120235473,
-            "9": 0.08027035,
-            "10": 0.111348301,
-            "11": 0.0775734186,
-            "12": 0.0363919139,
-            "13": 0.373679817,
-            "14": 0.010953933,
-            "15": 0.0175314844,
-            "16": 0.0449170172,
-            "17": 0.138515592
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.011214749,
-            "2": 0.0197017547,
-            "3": 0.285226315,
-            "4": 0.0175205208,
-            "5": 0.0132926935,
-            "6": 0.0216626115,
-            "7": 0.333182096,
-            "8": 0.00522531429,
-            "9": 0.140880451,
-            "10": 0.021182118,
-            "11": 0.045439519,
-            "12": 0.0145077277,
-            "13": 0.00304481923,
-            "14": 0.0215951577,
-            "15": 0.030918872,
-            "16": 0.0154053383
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
         "errors": [
-          "OpenAlex: no unique exact DOI match"
+          "OpenAlex: no unique exact DOI match",
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
         ]
       },
       "publication_metadata": {
@@ -14914,7 +14900,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85058517582",
       "date": "2017-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "|Comparing CBR values obtained from field with laboratory test results",
@@ -14983,12 +14969,12 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85020493749",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "citations": 25,
       "first_author": "Eriskin E.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000404961500037",
       "wos_uid": "WOS:000404961500037",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "author": "Ekinhan Eriskin, Sebnem Karahancer, Serdal Terzi, Mehmet Saltan",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -15312,7 +15298,8 @@
         "put_code": 216613963,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.21533/pen.v5.i2.1985",
@@ -16143,12 +16130,12 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84984973170",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "citations": 12,
       "first_author": "Sargin Karahancer S.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000385600100098",
       "wos_uid": "WOS:000385600100098",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "author": "Sebnem Sargin Karahancer, Ekinhan Eriskin, Onur Sarioglu, Buket Capali, Mehmet Saltan, Serdal Terzi",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -16564,7 +16551,8 @@
         "put_code": 105656558,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Marshall stability estimating using artificial neural network with polyparaphenylene terephtalamide fibre rate",
@@ -16575,12 +16563,12 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84992046827",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "citations": 6,
       "first_author": "Karahancer S.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000386824000029",
       "wos_uid": "WOS:000386824000029",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "author": "Sebnem Karahancer, Buket Capali, Ekinhan Eriskin, Nihat Morova, Sercan Serin, Mehmet Saltan, Serdal Terzi, Dicle Ozdemir Kucukcapraz",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -17073,7 +17061,8 @@
           "issue": "",
           "page": "1–5"
         }
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "title": "Utility of polyparaphenylene terephtalamide fiber in hot mix asphalt as a fiber",
@@ -17084,12 +17073,12 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84953318864",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-01",
+      "scopus_as_of": "2026-12-02",
       "citations": 18,
       "first_author": "Morova N.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000370308000009",
       "wos_uid": "WOS:000370308000009",
-      "wos_source": "ORCID (record identifier)",
+      "wos_source": "WoS Starter API",
       "author": "N. Morova, S. Serin, S. Terzi, M. Saltan, D. Ozdemir Kucukcapraz, S. Sargin Karahancer, E. Eriskin",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
@@ -17539,7 +17528,8 @@
         "put_code": 216613965,
         "checked_on": "2026-11-30",
         "contributors": []
-      }
+      },
+      "wos_as_of": "2026-12-02"
     },
     {
       "doi": "10.19113/sdufbed.85880",
@@ -18132,8 +18122,9 @@
   ],
   "metadata": {
     "publication_source": "Supplied publication archive; one manually added featured DOI",
-    "scopus_publications_as_of": "2026-12-01",
-    "orcid_as_of": "2026-12-01",
-    "openalex_discovery_as_of": "2026-12-01"
+    "scopus_publications_as_of": "2026-12-02",
+    "orcid_as_of": "2026-12-02",
+    "openalex_discovery_as_of": "2026-12-02",
+    "wos_publications_as_of": "2026-12-02"
   }
 }
