@@ -1,8 +1,7 @@
 name: Update publications and deploy website
 on:
   schedule:
-    - cron: '45 1 * * *'
-      timezone: 'Europe/Istanbul'
+    - cron: '45 0 * * *'
   workflow_dispatch:
     inputs:
       force_sdg_refresh:
