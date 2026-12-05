@@ -8,6 +8,12 @@
       "archived": false
     },
     {
+      "name": "card",
+      "description": "Academic Digital Business Card",
+      "language": "HTML",
+      "archived": false
+    },
+    {
       "name": "DBMR-Roundabout-Reliability",
       "description": "Reproducible SUMO framework and data for dynamic behavioral adaptation, congestion collapse, and reliability analysis at oversaturated roundabouts.",
       "language": "Python",
