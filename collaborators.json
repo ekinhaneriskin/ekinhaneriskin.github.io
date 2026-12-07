@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "researchers": {
     "orcid:0000-0002-4776-824X": {
       "name": "Serdal Terzi",
@@ -599,6 +599,7 @@
     "orcid:0000-0001-6218-0826": {
       "name": "Tahsin Baykal",
       "aliases": [
+        "T. Baykal",
         "Tahsin BAYKAL",
         "Tahsin Baykal"
       ],
@@ -614,11 +615,16 @@
         {
           "name": "Süleyman Demirel Üniversitesi",
           "country": "TR"
+        },
+        {
+          "name": "Isparta University of Applied Sciences",
+          "country": "TR"
         }
       ],
       "dois": [
         "10.1007/s40996-023-01320-6",
         "10.1016/j.conbuildmat.2022.128004",
+        "10.1061/9780784486214.036",
         "10.1061/jhyeff.heeng-6144",
         "10.24200/sci.2023.60144.6626",
         "10.31590/ejosat.1082868",
@@ -637,7 +643,7 @@
         "ORCID": "https://orcid.org/0000-0001-6218-0826",
         "OpenAlex": "https://openalex.org/A5020253926"
       },
-      "joint_publications": 7,
+      "joint_publications": 8,
       "first_year": 2022,
       "last_year": 2026
     },
@@ -1150,14 +1156,15 @@
       "first_year": 2020,
       "last_year": 2020
     },
-    "openalex:A5042105577": {
-      "name": "Akten Cengizhan",
+    "orcid:0000-0002-2081-5384": {
+      "name": "akten cengizhan",
       "aliases": [
         "A. Cengizhan",
         "Akten Cengizhan"
       ],
       "identifiers": [
-        "openalex:A5042105577"
+        "openalex:A5099808216",
+        "orcid:0000-0002-2081-5384"
       ],
       "institutions": [
         {
@@ -1169,8 +1176,17 @@
         "10.1016/j.conbuildmat.2019.117381",
         "10.1061/9780784482469.013"
       ],
+      "orcid_public": {
+        "name": "akten cengizhan",
+        "profiles": {},
+        "urls": [],
+        "orcid": "0000-0002-2081-5384",
+        "checked_on": "2026-12-07"
+      },
+      "urls": [],
       "profiles": {
-        "OpenAlex": "https://openalex.org/A5042105577"
+        "ORCID": "https://orcid.org/0000-0002-2081-5384",
+        "OpenAlex": "https://openalex.org/A5099808216"
       },
       "joint_publications": 2,
       "first_year": 2019,
@@ -1836,7 +1852,8 @@
         "name": "Ö. Terzi"
       },
       {
-        "name": "T. Baykal"
+        "name": "T. Baykal",
+        "id": "orcid:0000-0001-6218-0826"
       },
       {
         "name": "Ş. Karahançer",
@@ -2147,7 +2164,7 @@
       },
       {
         "name": "Akten Cengizhan",
-        "id": "openalex:A5042105577"
+        "id": "orcid:0000-0002-2081-5384"
       },
       {
         "name": "Mustafa Yasin Akbas",
@@ -2319,7 +2336,7 @@
       },
       {
         "name": "A. Cengizhan",
-        "id": "openalex:A5042105577"
+        "id": "orcid:0000-0002-2081-5384"
       }
     ],
     "10.21923/jesd.553502": [
@@ -2713,11 +2730,6 @@
       "position": 0
     },
     {
-      "doi": "10.1061/9780784486214.036",
-      "name": "T. Baykal",
-      "position": 1
-    },
-    {
       "doi": "10.1016/j.conbuildmat.2019.117381",
       "name": "Ekinhan Eriskin",
       "position": 4,
@@ -2750,7 +2762,7 @@
     }
   ],
   "diagnostics": {
-    "profiles_refreshed": 0,
+    "profiles_refreshed": 1,
     "profile_errors": 0
   }
 }
