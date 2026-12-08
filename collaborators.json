@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "researchers": {
     "orcid:0000-0002-4776-824X": {
       "name": "Serdal Terzi",
@@ -2762,7 +2762,7 @@
     }
   ],
   "diagnostics": {
-    "profiles_refreshed": 1,
+    "profiles_refreshed": 0,
     "profile_errors": 0
   }
 }
