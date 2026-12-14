@@ -139,7 +139,8 @@
     "orcid:0000-0001-6429-5176": {
       "name": "ozlem terzi",
       "aliases": [
-        "Özlem Terzi"
+        "Özlem Terzi",
+        "Ö. Terzi"
       ],
       "identifiers": [
         "openalex:A5078170981",
@@ -153,7 +154,8 @@
       ],
       "dois": [
         "10.1007/s11269-025-04399-w",
-        "10.1061/jhyeff.heeng-6144"
+        "10.1061/jhyeff.heeng-6144",
+        "10.1061/9780784486214.036"
       ],
       "orcid_public": {
         "name": "ozlem terzi",
@@ -167,7 +169,7 @@
         "ORCID": "https://orcid.org/0000-0001-6429-5176",
         "OpenAlex": "https://openalex.org/A5078170981"
       },
-      "joint_publications": 2,
+      "joint_publications": 3,
       "first_year": 2024,
       "last_year": 2026
     },
@@ -1845,7 +1847,8 @@
     ],
     "10.1061/9780784486214.036": [
       {
-        "name": "Ö. Terzi"
+        "name": "Ö. Terzi",
+        "id": "orcid:0000-0001-6429-5176"
       },
       {
         "name": "T. Baykal",
