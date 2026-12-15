@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-15",
   "researchers": {
     "orcid:0000-0002-4776-824X": {
       "name": "Serdal Terzi",
@@ -139,8 +139,7 @@
     "orcid:0000-0001-6429-5176": {
       "name": "ozlem terzi",
       "aliases": [
-        "Özlem Terzi",
-        "Ö. Terzi"
+        "Özlem Terzi"
       ],
       "identifiers": [
         "openalex:A5078170981",
@@ -154,8 +153,7 @@
       ],
       "dois": [
         "10.1007/s11269-025-04399-w",
-        "10.1061/jhyeff.heeng-6144",
-        "10.1061/9780784486214.036"
+        "10.1061/jhyeff.heeng-6144"
       ],
       "orcid_public": {
         "name": "ozlem terzi",
@@ -169,7 +167,7 @@
         "ORCID": "https://orcid.org/0000-0001-6429-5176",
         "OpenAlex": "https://openalex.org/A5078170981"
       },
-      "joint_publications": 3,
+      "joint_publications": 2,
       "first_year": 2024,
       "last_year": 2026
     },
@@ -1847,8 +1845,7 @@
     ],
     "10.1061/9780784486214.036": [
       {
-        "name": "Ö. Terzi",
-        "id": "orcid:0000-0001-6429-5176"
+        "name": "Ö. Terzi"
       },
       {
         "name": "T. Baykal",
