@@ -280,7 +280,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105057908777",
       "first_author": "Eriskin E.",
       "citations": 0,
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "orcid_work_metadata": {
         "doi": "10.1016/j.ress.2026.113930",
         "put_code": 234118449,
@@ -289,7 +289,7 @@
       },
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001945621800001",
       "wos_uid": "WOS:001945621800001",
-      "wos_as_of": "2026-12-25",
+      "wos_as_of": "2026-12-26",
       "wos_source": "WoS Starter API"
     },
     {
@@ -313,7 +313,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001749739900001",
       "date": "2026-04-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001749739900001",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -330,7 +330,7 @@
             17
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -340,45 +340,7 @@
           "10": 0.4000000059604645,
           "11": 0.9333000183105469
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.142796427,
-            "2": 0.00303962827,
-            "3": 0.010045439,
-            "4": 0.0141353607,
-            "5": 0.00466987491,
-            "6": 0.00607436895,
-            "7": 0.00559344888,
-            "8": 0.095867306,
-            "9": 0.0442930162,
-            "10": 0.25470531,
-            "11": 0.1632227,
-            "12": 0.0121528506,
-            "13": 0.00972545147,
-            "14": 0.00828555226,
-            "15": 0.016646266,
-            "16": 0.0257916451,
-            "17": 0.137672365
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.0306542,
-            "2": 0.0022257294,
-            "3": 0.0183742773,
-            "4": 0.0238991026,
-            "5": 0.0093422113,
-            "6": 0.00605080044,
-            "7": 0.00444287481,
-            "8": 0.0769037157,
-            "9": 0.0794899389,
-            "10": 0.0337710977,
-            "11": 0.635547876,
-            "12": 0.0278388988,
-            "13": 0.00536289066,
-            "14": 0.00261706882,
-            "15": 0.00852209888,
-            "16": 0.0349572487
-          }
-        },
+        "aurora": {},
         "recommended": [
           9,
           10,
@@ -399,7 +361,10 @@
           15,
           17
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         3,
@@ -515,7 +480,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Segment-level roughness forecasting and rule-based maintenance prioritization for pavement management systems using a simplified NBeatsX-inspired neural network",
@@ -529,7 +494,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001773633100001",
       "date": "2026-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001773633100001",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -757,7 +722,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "A Horizon-Adaptive Benchmarking Framework for Long-Term Reservoir Storage Forecasting Using Physics-Informed Transformers and Machine Learning",
@@ -775,7 +740,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001651149800011",
       "date": "2026-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001651149800011",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -788,7 +753,7 @@
             6
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "manual",
@@ -796,45 +761,7 @@
         "openalex": {
           "13": 0.821399986743927
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00311502814,
-            "2": 0.0218061209,
-            "3": 0.00441122055,
-            "4": 0.00823772,
-            "5": 0.00550302863,
-            "6": 0.0429815054,
-            "7": 0.355173409,
-            "8": 0.0276405811,
-            "9": 0.12930581,
-            "10": 0.00902107358,
-            "11": 0.0275779068,
-            "12": 0.162750155,
-            "13": 0.282047153,
-            "14": 0.0321986079,
-            "15": 0.0289104283,
-            "16": 0.0136554241,
-            "17": 0.0445060134
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00246119848,
-            "2": 0.00168787641,
-            "3": 0.00633166824,
-            "4": 0.00405254588,
-            "5": 0.0020037971,
-            "6": 0.0792672113,
-            "7": 0.753113508,
-            "8": 0.00222852943,
-            "9": 0.0905486569,
-            "10": 0.001089814,
-            "11": 0.00907021575,
-            "12": 0.0222331118,
-            "13": 0.00897493772,
-            "14": 0.00985063612,
-            "15": 0.00416796235,
-            "16": 0.00291842152
-          }
-        },
+        "aurora": {},
         "recommended": [
           13
         ],
@@ -846,7 +773,10 @@
           6,
           13
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         6
@@ -1051,7 +981,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Perpetual Pavement Design for Turkish Highways: A Sustainable Approach to Long-Life Asphalt Infrastructure",
@@ -1064,7 +994,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105044115246",
       "date": "2026-01-01",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1061/9780784487037.003|Perpetual Pavement Design for Turkish Highways: A Sustainable Approach to Long-Life Asphalt Infrastructure",
@@ -1911,7 +1841,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105051213848",
       "date": "2026-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1016/j.trpro.2026.07.182|Predictive modeling of pavement final service life using machine learning techniques",
@@ -2927,7 +2857,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001586172500036",
       "date": "2025-01-01",
       "first_author": "Terzi ",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001586172500036",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -3476,7 +3406,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Accident severity prediction in big data using auto-machine learning",
@@ -3495,7 +3425,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001591176700002",
       "date": "2025-01-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001591176700002",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -3508,7 +3438,7 @@
             3
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -3518,45 +3448,7 @@
           "9": 0.5378999710083008,
           "11": 0.5142999887466431
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0193659961,
-            "2": 0.00934290886,
-            "3": 0.8751,
-            "4": 0.0281744897,
-            "5": 0.0408086479,
-            "6": 0.00944620371,
-            "7": 0.0224815011,
-            "8": 0.0135606229,
-            "9": 0.0163674653,
-            "10": 0.0130732656,
-            "11": 0.0244309902,
-            "12": 0.0143879652,
-            "13": 0.00976872444,
-            "14": 0.0158092976,
-            "15": 0.0106029809,
-            "16": 0.0424604714,
-            "17": 0.0437816679
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00625740783,
-            "2": 0.00135576143,
-            "3": 0.0633200705,
-            "4": 0.00326460367,
-            "5": 0.0028858094,
-            "6": 0.00528174499,
-            "7": 0.00498356204,
-            "8": 0.00476337038,
-            "9": 0.0179728307,
-            "10": 0.013483814,
-            "11": 0.851840913,
-            "12": 0.0039569838,
-            "13": 0.00316628278,
-            "14": 0.00403479347,
-            "15": 0.00345372129,
-            "16": 0.00997838471
-          }
-        },
+        "aurora": {},
         "recommended": [
           3,
           9,
@@ -3573,7 +3465,10 @@
           9,
           11
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         3
@@ -3856,7 +3751,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Collaborative Game-Theoretic Optimization of Public Transport Fare Policies: A Global Framework for Sustainable Urban Mobility",
@@ -3876,7 +3771,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001386540200001",
       "date": "2024-12-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001386540200001",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -3892,7 +3787,7 @@
             17
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -3902,45 +3797,7 @@
           "10": 0.5676000118255615,
           "11": 1.0
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0141510069,
-            "2": 0.0109004378,
-            "3": 0.00450828671,
-            "4": 0.00555050373,
-            "5": 0.0030978024,
-            "6": 0.0095961988,
-            "7": 0.0129958391,
-            "8": 0.0451390743,
-            "9": 0.138358325,
-            "10": 0.00914219,
-            "11": 0.526149511,
-            "12": 0.119600713,
-            "13": 0.0161099732,
-            "14": 0.0107432306,
-            "15": 0.207721531,
-            "16": 0.0132629871,
-            "17": 0.0509412
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.521377623,
-            "2": 0.00437024143,
-            "3": 0.00545219285,
-            "4": 0.00799457077,
-            "5": 0.0024719066,
-            "6": 0.0073902728,
-            "7": 0.00432492653,
-            "8": 0.124442473,
-            "9": 0.0186697319,
-            "10": 0.081794329,
-            "11": 0.137625128,
-            "12": 0.0315435715,
-            "13": 0.00824779924,
-            "14": 0.00227944134,
-            "15": 0.0105967913,
-            "16": 0.031419
-          }
-        },
+        "aurora": {},
         "recommended": [
           9,
           10,
@@ -3958,7 +3815,10 @@
           11,
           17
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         9,
@@ -4070,7 +3930,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Using Ensemble Machine Learning to Estimate International Roughness Index of Asphalt Pavements",
@@ -4084,7 +3944,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001132106300001",
       "date": "2024-08-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001132106300001",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -4404,7 +4264,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Predicting Hydrological Droughts of Long-Narrow Type Drainage Basin Using Monte Carlo Technique",
@@ -4423,7 +4283,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001202621600013",
       "date": "2024-06-01",
       "first_author": "Baykal T.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001202621600013",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -4437,7 +4297,7 @@
             8
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -4446,45 +4306,7 @@
           "6": 0.7778000235557556,
           "13": 0.5351999998092651
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.010969162,
-            "2": 0.0303973854,
-            "3": 0.00479236245,
-            "4": 0.00576490164,
-            "5": 0.0055552721,
-            "6": 0.678625107,
-            "7": 0.00877967477,
-            "8": 0.0213647187,
-            "9": 0.0750777423,
-            "10": 0.0088018775,
-            "11": 0.0279265642,
-            "12": 0.160391748,
-            "13": 0.014136374,
-            "14": 0.00909498334,
-            "15": 0.0752593875,
-            "16": 0.0101014078,
-            "17": 0.0373094678
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.0459390469,
-            "2": 0.0337109789,
-            "3": 0.00515517313,
-            "4": 0.0054606162,
-            "5": 0.00225416129,
-            "6": 0.60520345,
-            "7": 0.00495485077,
-            "8": 0.103016287,
-            "9": 0.0234688297,
-            "10": 0.0101740407,
-            "11": 0.0456637144,
-            "12": 0.030346401,
-            "13": 0.0323888063,
-            "14": 0.0110342,
-            "15": 0.032854829,
-            "16": 0.00837457832
-          }
-        },
+        "aurora": {},
         "recommended": [
           6,
           13
@@ -4499,7 +4321,10 @@
           8,
           13
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         6,
@@ -4755,7 +4580,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "An alternative approach for increasing the visibility of roads",
@@ -4774,7 +4599,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:001416924800003",
       "date": "2024-01-01",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:001416924800003",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -4788,7 +4613,7 @@
             11
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -4797,45 +4622,7 @@
           "9": 0.8970999717712402,
           "11": 0.7250000238418579
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00672376156,
-            "2": 0.00900870562,
-            "3": 0.0168024302,
-            "4": 0.0112133026,
-            "5": 0.00569790602,
-            "6": 0.0485472977,
-            "7": 0.0270057023,
-            "8": 0.0102636814,
-            "9": 0.0441868,
-            "10": 0.00614339113,
-            "11": 0.533953309,
-            "12": 0.03316,
-            "13": 0.00787121058,
-            "14": 0.0258946419,
-            "15": 0.0461726487,
-            "16": 0.0101611912,
-            "17": 0.0191081464
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.0040701814,
-            "2": 0.00161082298,
-            "3": 0.0197916403,
-            "4": 0.00246474822,
-            "5": 0.00123641791,
-            "6": 0.0249898,
-            "7": 0.00789331924,
-            "8": 0.00262362463,
-            "9": 0.016947167,
-            "10": 0.00353680295,
-            "11": 0.859685481,
-            "12": 0.0121545792,
-            "13": 0.00355749764,
-            "14": 0.030786844,
-            "15": 0.00578632345,
-            "16": 0.00286479574
-          }
-        },
+        "aurora": {},
         "recommended": [
           9,
           11
@@ -4850,7 +4637,10 @@
           9,
           11
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         3,
@@ -5400,7 +5190,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.56578/jche020203",
@@ -6570,7 +6360,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000900793700004",
       "date": "2023-06-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000900793700004",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -6583,7 +6373,7 @@
             11
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "manual",
@@ -6592,45 +6382,7 @@
           "9": 0.8970999717712402,
           "11": 0.7603999972343445
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00472679734,
-            "2": 0.0106964409,
-            "3": 0.00841072202,
-            "4": 0.00566849113,
-            "5": 0.00306630135,
-            "6": 0.0145524144,
-            "7": 0.23333475,
-            "8": 0.0344560742,
-            "9": 0.316940784,
-            "10": 0.00462073088,
-            "11": 0.0460961461,
-            "12": 0.25560838,
-            "13": 0.0121275485,
-            "14": 0.0127030313,
-            "15": 0.0632644296,
-            "16": 0.00843012333,
-            "17": 0.0406728387
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00375740835,
-            "2": 0.000846802373,
-            "3": 0.0184784103,
-            "4": 0.00314437621,
-            "5": 0.00116544869,
-            "6": 0.00406233547,
-            "7": 0.0211467054,
-            "8": 0.00535582844,
-            "9": 0.0365986042,
-            "10": 0.00426076865,
-            "11": 0.87018621,
-            "12": 0.0142478254,
-            "13": 0.00714670168,
-            "14": 0.003358074,
-            "15": 0.00386358076,
-            "16": 0.00238087564
-          }
-        },
+        "aurora": {},
         "recommended": [
           9,
           11
@@ -6644,7 +6396,10 @@
           9,
           11
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         11
@@ -7006,7 +6761,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Importance of A-pillars of vehicles during intersection approach",
@@ -7024,58 +6779,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00931334496,
-            "2": 0.00735497475,
-            "3": 0.0317565501,
-            "4": 0.00992208719,
-            "5": 0.0110241175,
-            "6": 0.00842428207,
-            "7": 0.0529986322,
-            "8": 0.014369458,
-            "9": 0.0185834169,
-            "10": 0.0110542476,
-            "11": 0.563585818,
-            "12": 0.0152468681,
-            "13": 0.0162472129,
-            "14": 0.0220523179,
-            "15": 0.0327906609,
-            "16": 0.0356166363,
-            "17": 0.0186368227
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00414669607,
-            "2": 0.00132235512,
-            "3": 0.0320354551,
-            "4": 0.00235467451,
-            "5": 0.00148326729,
-            "6": 0.00382802403,
-            "7": 0.0116479062,
-            "8": 0.00267451396,
-            "9": 0.0154956123,
-            "10": 0.00565635785,
-            "11": 0.896239698,
-            "12": 0.00690474361,
-            "13": 0.00345823914,
-            "14": 0.00347472401,
-            "15": 0.00430154195,
-            "16": 0.00497620599
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
-        "review_candidates": [
-          11
-        ],
+        "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -7186,7 +6904,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000813423000003",
       "date": "2022-08-01",
       "first_author": "Taciroğlu M.V.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000813423000003",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -7561,7 +7279,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Development of dynamic traffic signal control based on Monte Carlo simulation approach",
@@ -7578,7 +7296,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000742841900008",
       "date": "2022-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000742841900008",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -7591,7 +7309,7 @@
             11
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "manual",
@@ -7599,45 +7317,7 @@
         "openalex": {
           "11": 0.7250000238418579
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00651955605,
-            "2": 0.0148044825,
-            "3": 0.0101416111,
-            "4": 0.0146926045,
-            "5": 0.00921464,
-            "6": 0.0062405467,
-            "7": 0.118757099,
-            "8": 0.0407718718,
-            "9": 0.173790842,
-            "10": 0.0172941387,
-            "11": 0.322178245,
-            "12": 0.0337795913,
-            "13": 0.0696063936,
-            "14": 0.00598070025,
-            "15": 0.0184561312,
-            "16": 0.0171702802,
-            "17": 0.0758306086
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00464308634,
-            "2": 0.0011663459,
-            "3": 0.0332276821,
-            "4": 0.00329083856,
-            "5": 0.00199282472,
-            "6": 0.00543186767,
-            "7": 0.00988520123,
-            "8": 0.00393529749,
-            "9": 0.0293535478,
-            "10": 0.00720343366,
-            "11": 0.880952179,
-            "12": 0.00452605123,
-            "13": 0.00311945099,
-            "14": 0.00369755737,
-            "15": 0.00322250579,
-            "16": 0.00435214676
-          }
-        },
+        "aurora": {},
         "recommended": [
           11
         ],
@@ -7648,7 +7328,10 @@
         "applied": [
           11
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         11
@@ -7852,7 +7535,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.31590/ejosat.1082868",
@@ -8367,7 +8050,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000535925900030",
       "date": "2020-07-20",
       "first_author": "Terzi S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000535925900030",
       "wos_source": "WoS Starter API",
       "sdg_manual": true,
@@ -8381,7 +8064,7 @@
             9
           ]
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "manual",
@@ -8391,45 +8074,7 @@
           "9": 0.5378999710083008,
           "12": 1.0
         },
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00285106897,
-            "2": 0.102986395,
-            "3": 0.00323438644,
-            "4": 0.00400403142,
-            "5": 0.00477102399,
-            "6": 0.0309001803,
-            "7": 0.13640511,
-            "8": 0.0391325355,
-            "9": 0.199436605,
-            "10": 0.00515577197,
-            "11": 0.0112786591,
-            "12": 0.375314057,
-            "13": 0.0451006889,
-            "14": 0.0140610635,
-            "15": 0.0416472256,
-            "16": 0.00629216433,
-            "17": 0.0260608792
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00199441,
-            "2": 0.00293636229,
-            "3": 0.00436211796,
-            "4": 0.00258159218,
-            "5": 0.00159335055,
-            "6": 0.0367405452,
-            "7": 0.697537661,
-            "8": 0.00343655329,
-            "9": 0.0781824663,
-            "10": 0.00190136314,
-            "11": 0.00420787558,
-            "12": 0.0422436744,
-            "13": 0.0238177888,
-            "14": 0.0889276341,
-            "15": 0.00800233148,
-            "16": 0.00153424905
-          }
-        },
+        "aurora": {},
         "recommended": [
           7,
           9,
@@ -8446,7 +8091,10 @@
           9,
           12
         ],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "sdg_manual_goals": [
         7,
@@ -8849,7 +8497,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Evaluating mechanical properties of bitumen and hot mix asphalt modified with nano ferric oxide",
@@ -8863,7 +8511,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000514748700061",
       "date": "2020-02-20",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000514748700061",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -9346,7 +8994,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Investigation the Usability of Garnet as Filler Material in Hot Mix Asphalt",
@@ -9359,7 +9007,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085204877",
       "date": "2020-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_60|Investigation the Usability of Garnet as Filler Material in Hot Mix Asphalt",
@@ -9880,7 +9528,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085193242",
       "date": "2020-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_54|Expanded Glass Usability in Hot-Mix Asphalt as Fine Aggregate",
@@ -10407,7 +10055,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85085218062",
       "date": "2020-01-01",
       "first_author": "Karahancer B.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1007/978-981-15-2349-6_61|Utility of Aramid, Polyolefin and Polypropylene Combination in Hot Mix Asphalt as a Fiber Material",
@@ -10415,56 +10063,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0035417974,
-            "2": 0.108035296,
-            "3": 0.00207915902,
-            "4": 0.00568985939,
-            "5": 0.0042784512,
-            "6": 0.0404425859,
-            "7": 0.0466798246,
-            "8": 0.0262931883,
-            "9": 0.227129936,
-            "10": 0.00639480352,
-            "11": 0.0398418903,
-            "12": 0.303230584,
-            "13": 0.0700343549,
-            "14": 0.0110808611,
-            "15": 0.0673903227,
-            "16": 0.00639000535,
-            "17": 0.0283519924
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00238914811,
-            "2": 0.00426092884,
-            "3": 0.00292727328,
-            "4": 0.00298308907,
-            "5": 0.00136840891,
-            "6": 0.0471278653,
-            "7": 0.360091,
-            "8": 0.00828766264,
-            "9": 0.0655593127,
-            "10": 0.000981906662,
-            "11": 0.0228868835,
-            "12": 0.328541398,
-            "13": 0.12623702,
-            "14": 0.0152361179,
-            "15": 0.00964490604,
-            "16": 0.00147707423
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -11125,7 +10738,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000454358700012",
       "date": "2019-01-02",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000454358700012",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -11596,7 +11209,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Moisture Susceptibility of Nano-Al2O3 and SiO2 Modified Asphalt Mixtures",
@@ -11609,7 +11222,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85073903849",
       "date": "2019-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.1061/9780784482469.013|Moisture Susceptibility of Nano-Al2O3 and SiO2 Modified Asphalt Mixtures",
@@ -11617,56 +11230,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
-        "status": "no_consensus",
+        "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00269341469,
-            "2": 0.0165779889,
-            "3": 0.00267371535,
-            "4": 0.00297194719,
-            "5": 0.00204798579,
-            "6": 0.135482788,
-            "7": 0.0450349152,
-            "8": 0.0116832256,
-            "9": 0.109068692,
-            "10": 0.00365969539,
-            "11": 0.0199735165,
-            "12": 0.263019741,
-            "13": 0.0161543489,
-            "14": 0.0164526105,
-            "15": 0.135982722,
-            "16": 0.00457590818,
-            "17": 0.0166483223
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00192547764,
-            "2": 0.00506748445,
-            "3": 0.00334165152,
-            "4": 0.00281026633,
-            "5": 0.0011018709,
-            "6": 0.0961284414,
-            "7": 0.235192358,
-            "8": 0.00734520704,
-            "9": 0.0626826361,
-            "10": 0.000873111305,
-            "11": 0.0126080913,
-            "12": 0.403802484,
-            "13": 0.13316533,
-            "14": 0.0225298386,
-            "15": 0.0101282103,
-            "16": 0.00129751104
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -12018,59 +11596,24 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "no_doi",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00399914384,
-            "2": 0.22742644,
-            "3": 0.00242641568,
-            "4": 0.00741028786,
-            "5": 0.0062430203,
-            "6": 0.0569323301,
-            "7": 0.0365465,
-            "8": 0.0193064809,
-            "9": 0.111985832,
-            "10": 0.00578868389,
-            "11": 0.0197302401,
-            "12": 0.264522612,
-            "13": 0.133948267,
-            "14": 0.0123333335,
-            "15": 0.0729167759,
-            "16": 0.00568860769,
-            "17": 0.0179828107
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00260811951,
-            "2": 0.00492074946,
-            "3": 0.0035287654,
-            "4": 0.0033619348,
-            "5": 0.00123189855,
-            "6": 0.0778034404,
-            "7": 0.229916155,
-            "8": 0.00968514,
-            "9": 0.0622206368,
-            "10": 0.00095392717,
-            "11": 0.0254760534,
-            "12": 0.408745557,
-            "13": 0.14122878,
-            "14": 0.0157975592,
-            "15": 0.0109497681,
-            "16": 0.00157161755
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "author": "Karahancer, S., Eriskin, E., Saltan, M., Terzi, S., Akbas, M. Y., Cengizhan, A.",
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.21923/jesd.553502",
@@ -12500,7 +12043,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85061295763",
       "date": "2018-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "|Sulphur factory waste usability in hot mix asphalt as filler material",
@@ -12508,56 +12051,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "no_doi",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00486752391,
-            "2": 0.0400279462,
-            "3": 0.0020467937,
-            "4": 0.0041231215,
-            "5": 0.00421774387,
-            "6": 0.0261718333,
-            "7": 0.0330194533,
-            "8": 0.050252378,
-            "9": 0.333692431,
-            "10": 0.008022964,
-            "11": 0.052110374,
-            "12": 0.365380555,
-            "13": 0.0595739186,
-            "14": 0.00970822573,
-            "15": 0.0818643272,
-            "16": 0.00965589285,
-            "17": 0.0542651117
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.0023440381,
-            "2": 0.00440655462,
-            "3": 0.00265463139,
-            "4": 0.00452674,
-            "5": 0.00076855591,
-            "6": 0.018875964,
-            "7": 0.0241916385,
-            "8": 0.017592093,
-            "9": 0.0636625364,
-            "10": 0.00103236584,
-            "11": 0.0574953891,
-            "12": 0.756237745,
-            "13": 0.0182343386,
-            "14": 0.00838368293,
-            "15": 0.0160200838,
-            "16": 0.00357365189
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       }
     },
     {
@@ -12963,7 +12471,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "USABILITY OF HEMP FIBER IN DENSE GRADED HOT MIX ASPHALT MIXTURE",
@@ -13325,7 +12833,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.21923/jesd.306098",
@@ -13713,7 +13221,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000416528900013",
       "date": "2017-09-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000416528900013",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -14039,7 +13547,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Modelling Marshall Stability of fiber reinforced asphalt mixtures with ANFIS",
@@ -14052,7 +13560,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85030233095",
       "date": "2017-08-03",
       "first_author": "Morova N.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000450992400031",
       "wos_uid": "WOS:000450992400031",
       "wos_source": "WoS Starter API",
@@ -14063,56 +13571,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
-        "status": "no_consensus",
+        "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00637349486,
-            "2": 0.00989925861,
-            "3": 0.00456941128,
-            "4": 0.00684484839,
-            "5": 0.00485053658,
-            "6": 0.0192816854,
-            "7": 0.0248346031,
-            "8": 0.0309048593,
-            "9": 0.100273758,
-            "10": 0.00776410103,
-            "11": 0.559014678,
-            "12": 0.0934141,
-            "13": 0.0184866786,
-            "14": 0.0110455155,
-            "15": 0.166590482,
-            "16": 0.0190743804,
-            "17": 0.0335844159
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00198746915,
-            "2": 0.00647895,
-            "3": 0.0047250404,
-            "4": 0.00361160957,
-            "5": 0.000709328742,
-            "6": 0.0568059459,
-            "7": 0.052676294,
-            "8": 0.00888039917,
-            "9": 0.0671393,
-            "10": 0.00107370329,
-            "11": 0.0369257182,
-            "12": 0.698555171,
-            "13": 0.0272498857,
-            "14": 0.0169114694,
-            "15": 0.0143288523,
-            "16": 0.00194081687
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -14499,7 +13972,7 @@
           "page": "174–179"
         }
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Examination of the Effect of Superhydrophobic Coated Pavement under Wet Conditions",
@@ -14513,7 +13986,7 @@
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000404961500070",
       "date": "2017-01-01",
       "first_author": "Eriskin E.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "wos_uid": "WOS:000404961500070",
       "wos_source": "WoS Starter API",
       "sdg_classification": {
@@ -14523,58 +13996,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
         "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0131084025,
-            "2": 0.00889742374,
-            "3": 0.326430023,
-            "4": 0.0166133344,
-            "5": 0.0178133845,
-            "6": 0.0490714908,
-            "7": 0.0205459893,
-            "8": 0.0065446496,
-            "9": 0.00918230414,
-            "10": 0.00919249654,
-            "11": 0.214118928,
-            "12": 0.0172510445,
-            "13": 0.0103320479,
-            "14": 0.0447832346,
-            "15": 0.0335197747,
-            "16": 0.0260989368,
-            "17": 0.0208141506
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00341666839,
-            "2": 0.000948456582,
-            "3": 0.0151447561,
-            "4": 0.00155571033,
-            "5": 0.000893713615,
-            "6": 0.00795346312,
-            "7": 0.00458195712,
-            "8": 0.00251199282,
-            "9": 0.011135309,
-            "10": 0.00300786691,
-            "11": 0.929544747,
-            "12": 0.00642849086,
-            "13": 0.00283372,
-            "14": 0.00383311254,
-            "15": 0.00377781759,
-            "16": 0.0024322297
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
-        "review_candidates": [
-          11
-        ],
+        "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -14819,7 +14255,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Estimation of specific gravity with penetration and penetration index parameters by artificial neural network",
@@ -14832,7 +14268,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85035317532",
       "date": "2017-01-01",
       "first_author": "Serin S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "10.21533/pen.v5i2.106|Estimation of specific gravity with penetration and penetration index parameters by artificial neural network",
@@ -14840,7 +14276,7 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-12-25",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
@@ -14921,7 +14357,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85058517582",
       "date": "2017-01-01",
       "first_author": "Karahancer S.",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "sdg_classification": {
         "version": "openalex-aurora-v5",
         "identity": "|Comparing CBR values obtained from field with laboratory test results",
@@ -14929,56 +14365,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "no_doi",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00891077518,
-            "2": 0.109215677,
-            "3": 0.00439456105,
-            "4": 0.0325335562,
-            "5": 0.0313254893,
-            "6": 0.0117560029,
-            "7": 0.0439376831,
-            "8": 0.108454585,
-            "9": 0.166088939,
-            "10": 0.0195764303,
-            "11": 0.0220329762,
-            "12": 0.0664519072,
-            "13": 0.227935851,
-            "14": 0.00819936395,
-            "15": 0.0116997957,
-            "16": 0.0125650167,
-            "17": 0.0775383115
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00954132061,
-            "2": 0.0300134961,
-            "3": 0.410516351,
-            "4": 0.0917183235,
-            "5": 0.00953637157,
-            "6": 0.0268458594,
-            "7": 0.133485451,
-            "8": 0.0089419838,
-            "9": 0.130561158,
-            "10": 0.025996007,
-            "11": 0.0126957698,
-            "12": 0.0434887856,
-            "13": 0.00456480402,
-            "14": 0.0171873942,
-            "15": 0.028682461,
-            "16": 0.0162244402
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       }
     },
     {
@@ -14990,7 +14391,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85020493749",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "citations": 25,
       "first_author": "Eriskin E.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000404961500037",
@@ -15320,7 +14721,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.21533/pen.v5.i2.1985",
@@ -16151,7 +15552,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84984973170",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "citations": 12,
       "first_author": "Sargin Karahancer S.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000385600100098",
@@ -16573,7 +15974,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Marshall stability estimating using artificial neural network with polyparaphenylene terephtalamide fibre rate",
@@ -16584,7 +15985,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84992046827",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "citations": 6,
       "first_author": "Karahancer S.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000386824000029",
@@ -16598,56 +15999,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title+abstract",
         "abstract_source": "OpenAlex",
-        "status": "no_consensus",
+        "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.0049611032,
-            "2": 0.0076738894,
-            "3": 0.00658553839,
-            "4": 0.00655472279,
-            "5": 0.00398859382,
-            "6": 0.025552243,
-            "7": 0.014674753,
-            "8": 0.0189983249,
-            "9": 0.0825262368,
-            "10": 0.00496715307,
-            "11": 0.368198186,
-            "12": 0.108419,
-            "13": 0.00933885574,
-            "14": 0.0226623714,
-            "15": 0.208279669,
-            "16": 0.0149591863,
-            "17": 0.0344185531
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00291698263,
-            "2": 0.0036163975,
-            "3": 0.00735308789,
-            "4": 0.0125671253,
-            "5": 0.000989146647,
-            "6": 0.0176816378,
-            "7": 0.0317229033,
-            "8": 0.0179257225,
-            "9": 0.350171,
-            "10": 0.0015079414,
-            "11": 0.103007123,
-            "12": 0.421067268,
-            "13": 0.00817232206,
-            "14": 0.00772721181,
-            "15": 0.00886442,
-            "16": 0.00470972294
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -17083,7 +16449,7 @@
           "page": "1–5"
         }
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "title": "Utility of polyparaphenylene terephtalamide fiber in hot mix asphalt as a fiber",
@@ -17094,7 +16460,7 @@
       "scopus_link": "https://www.scopus.com/record/display.uri?eid=2-s2.0-84953318864",
       "index": "scopus",
       "source": "Scopus",
-      "scopus_as_of": "2026-12-25",
+      "scopus_as_of": "2026-12-26",
       "citations": 18,
       "first_author": "Morova N.",
       "wos_link": "https://www.webofscience.com/wos/woscc/full-record/WOS:000370308000009",
@@ -17108,56 +16474,21 @@
           "mode": "auto",
           "manual_goals": []
         },
-        "checked_on": "2026-11-26",
+        "checked_on": "2026-12-26",
         "input": "title only",
         "abstract_source": null,
         "status": "review",
         "openalex_status": "no_labels",
         "openalex": {},
-        "aurora": {
-          "aurora-sdg-multi": {
-            "1": 0.00398764,
-            "2": 0.0901699364,
-            "3": 0.00250282884,
-            "4": 0.00793719292,
-            "5": 0.00413391,
-            "6": 0.0478516221,
-            "7": 0.0873911679,
-            "8": 0.0275132954,
-            "9": 0.302740753,
-            "10": 0.00721338391,
-            "11": 0.0418328345,
-            "12": 0.279609591,
-            "13": 0.0694390833,
-            "14": 0.00888145,
-            "15": 0.0564852357,
-            "16": 0.00636076927,
-            "17": 0.0384344459
-          },
-          "elsevier-sdg-multi": {
-            "1": 0.00234324229,
-            "2": 0.00422556046,
-            "3": 0.00338031608,
-            "4": 0.00279897894,
-            "5": 0.00136357895,
-            "6": 0.0924388841,
-            "7": 0.434460521,
-            "8": 0.00543483393,
-            "9": 0.0460954197,
-            "10": 0.000861241,
-            "11": 0.0167094674,
-            "12": 0.259495467,
-            "13": 0.103030182,
-            "14": 0.0155195426,
-            "15": 0.010363753,
-            "16": 0.00147900649
-          }
-        },
+        "aurora": {},
         "recommended": [],
         "recommended_sources": {},
         "review_candidates": [],
         "applied": [],
-        "errors": []
+        "errors": [
+          "aurora-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403",
+          "elsevier-sdg-multi: aurora-sdg.labs.vu.nl: HTTP 403"
+        ]
       },
       "publication_metadata": {
         "crossref": {
@@ -17550,7 +16881,7 @@
         "checked_on": "2026-11-30",
         "contributors": []
       },
-      "wos_as_of": "2026-12-25"
+      "wos_as_of": "2026-12-26"
     },
     {
       "doi": "10.19113/sdufbed.85880",
@@ -18143,9 +17474,9 @@
   ],
   "metadata": {
     "publication_source": "Supplied publication archive; one manually added featured DOI",
-    "scopus_publications_as_of": "2026-12-25",
-    "orcid_as_of": "2026-12-25",
-    "openalex_discovery_as_of": "2026-12-25",
-    "wos_publications_as_of": "2026-12-25"
+    "scopus_publications_as_of": "2026-12-26",
+    "orcid_as_of": "2026-12-26",
+    "openalex_discovery_as_of": "2026-12-26",
+    "wos_publications_as_of": "2026-12-26"
   }
 }
